@@ -2,6 +2,9 @@ import type { NextConfig } from "next";
 const config: NextConfig = {
   poweredByHeader: false,
   devIndicators: false,
+  experimental: {
+    agentUpgrade: "security",
+  },
   images: {
     deviceSizes: [360, 540, 750, 1080, 1440, 1600],
     imageSizes: [96, 160, 240, 320],

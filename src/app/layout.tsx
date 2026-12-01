@@ -43,7 +43,6 @@ export const metadata: Metadata = {
       },
     ],
   },
-  icons: { icon: "/icon.svg" },
 };
 export const viewport: Viewport = { themeColor: "#080808" };
 export default function RootLayout({
