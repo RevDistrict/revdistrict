@@ -14,7 +14,6 @@ import { vehicleHref } from "@/lib/vehicle";
 import { money, number, site } from "@/lib/site";
 import { VehicleGallery } from "@/components/vehicle-gallery";
 import { VehicleActions } from "@/components/vehicle-actions";
-import { PaymentCalculator } from "@/components/payment-calculator";
 import { LeadForm } from "@/components/lead-form";
 import { VehicleCard } from "@/components/vehicle-card";
 import { ButtonLink } from "@/components/ui";
@@ -81,7 +80,6 @@ export default async function VehiclePage({ params }: Props) {
         <nav aria-label="Vehicle sections">
           <a href="#overview">Overview</a>
           <a href="#details">The details</a>
-          <a href="#payment">Your budget</a>
           <a href="#inquire">Make it yours</a>
         </nav>
         <VehicleActions id={v.id} name={v.name} />
@@ -191,13 +189,6 @@ export default async function VehiclePage({ params }: Props) {
               MIDVALE, UTAH · MON–SAT 10AM–7PM
             </span>
           </div>
-          <section id="payment">
-            <PaymentCalculator
-              price={v.price || 30000}
-              vehicleId={v.id}
-              compact
-            />
-          </section>
           <Link href="/sell-your-vehicle" className="trade-prompt">
             <div>
               <span className="mono">TRADING UP?</span>
