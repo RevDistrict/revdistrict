@@ -88,7 +88,7 @@ export default function ContactPage() {
           <div className="contact-hours">
             <span className="mono">SHOWROOM HOURS</span>
             <p>
-              Monday–Saturday<strong>10:00 AM–7:00 PM</strong>
+              Monday–Saturday<strong>9:00 AM–8:00 PM</strong>
             </p>
             <p>
               Sunday<strong>Closed</strong>

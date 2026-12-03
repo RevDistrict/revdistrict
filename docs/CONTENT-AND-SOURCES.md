@@ -40,7 +40,7 @@ The shared accent is now richer logo-inspired gold (`#e5aa3d`), with warmer high
 - [Acura Integra example detail page](https://www.utahusedcarfactory.com/inventory/2024-acura-integra-a-spec-technology/1173076)
 - [Current secure financing page](https://www.utahusedcarfactory.com/financing)
 
-Public source facts, checked September 23, 2026: 7036 S High Tech Dr, Midvale UT 84047; (801) 906-8111; utahusedcarfactory@gmail.com; Monday through Saturday 10 AM–7 PM, Sunday closed. No invented awards, ratings, customer counts, reviews or financing promises were added.
+Public source facts, checked December 3, 2026: 7036 S High Tech Dr, Midvale UT 84047; (801) 906-8111; utahusedcarfactory@gmail.com; Monday through Saturday 9 AM–8 PM, Sunday closed. No invented awards, ratings, customer counts, reviews or financing promises were added.
 
 ## Reference research
 

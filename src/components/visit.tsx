@@ -37,7 +37,7 @@ export function Visit() {
         </a>
         <div className="visit-hours">
           <p>
-            Monday–Saturday<span>10:00 AM–7:00 PM</span>
+            Monday–Saturday<span>9:00 AM–8:00 PM</span>
           </p>
           <p>
             Sunday<span>Closed</span>

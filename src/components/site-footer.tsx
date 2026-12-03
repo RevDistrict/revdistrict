@@ -32,7 +32,7 @@ export function SiteFooter() {
             <br />
             {site.city}
           </a>
-          <span className="mono">MON–SAT 10AM–7PM · SUNDAY CLOSED</span>
+          <span className="mono">MON–SAT 9AM–8PM · SUNDAY CLOSED</span>
         </div>
       </div>
       <div className="footer-bottom">
