@@ -66,13 +66,12 @@ try {
       if (rejectLead) return reply(422, { message: "Synthetic refusal" });
       if (omitMessageId) return reply(200, {});
       const body = JSON.parse(raw);
-      const [attachment] = body.attachments;
-      assert.equal(attachment.filename, "lead.xml");
+      assert.equal(body.attachments, undefined, "Leads are plain-text emails");
       received.push({
         raw,
         to: body.to,
         from: body.from,
-        xml: Buffer.from(attachment.content, "base64").toString("utf8"),
+        text: body.text,
       });
       reply(200, { id: "fixture-message-id" });
     });
@@ -195,20 +194,20 @@ try {
     assert.equal(response.status, 201, intent);
     const receipt = await response.json();
     const email = received.at(-1);
-    assert.ok(email.xml.includes(receipt.reference));
+    assert.ok(email.text.includes(receipt.reference));
     assert.deepEqual(email.to, ["leads@example.test"]);
     assert.ok(email.from.includes("<website@example.test>"));
     assert.ok(
       !email.raw.includes("attacker@example.test") &&
-        !email.xml.includes("Forged vehicle"),
+        !email.text.includes("Forged vehicle"),
     );
     if (intent === "availability") {
       assert.ok(
-        email.xml.includes(`<vin>${vehicle.vin}</vin>`) &&
-          email.xml.includes(`<stock>${vehicle.stock}</stock>`),
+        email.text.includes(`VIN: ${vehicle.vin}`) &&
+          email.text.includes(`Stock: ${vehicle.stock}`),
       );
       assert.ok(
-        !email.xml.includes("<odometer"),
+        !email.text.includes("Mileage:"),
         "Unknown inventory mileage stays unknown",
       );
     }
@@ -232,7 +231,7 @@ try {
     (await submit({ ...lead, vehicleId: "removed-vehicle" })).status,
     201,
   );
-  assert.ok(received.at(-1).xml.includes("<year></year>"));
+  assert.ok(!received.at(-1).text.includes("Vehicle:"));
 
   browser = await chromium.launch({
     headless: true,
@@ -276,20 +275,8 @@ try {
     ).status,
     410,
   );
-  const parsed = await page.evaluate(
-    (docs) =>
-      docs.map((xml) => {
-        const doc = new DOMParser().parseFromString(xml, "application/xml");
-        return {
-          errors: doc.querySelectorAll("parsererror").length,
-          prospects: doc.querySelectorAll("adf > prospect").length,
-          name: doc.querySelector('customer name[part="first"]')?.textContent,
-        };
-      }),
-    received.map((message) => message.xml),
-  );
-  for (const doc of parsed)
-    assert.deepEqual(doc, { errors: 0, prospects: 1, name: "Synthetic" });
+  for (const message of received)
+    assert.ok(message.text.includes("Name: Synthetic"));
   // The pulsing loading state animates opacity, so axe reads a transient low-contrast color from it.
   await page.locator(".loading-page").waitFor({ state: "detached" });
   const accessibility = await new AxeBuilder({ page })
