@@ -185,9 +185,7 @@ export default async function VehiclePage({ params }: Props) {
                 Text us
               </Link>
             </div>
-            <span className="small muted">
-              MIDVALE, UTAH · MON–SAT 9AM–8PM
-            </span>
+            <span className="small muted">MIDVALE, UTAH · MON–SAT 9AM–8PM</span>
           </div>
           <Link href="/sell-your-vehicle" className="trade-prompt">
             <div>
