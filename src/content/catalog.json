@@ -1,0 +1,6312 @@
+[
+  {
+    "id": "consignment",
+    "title": "Consignment",
+    "file": "src/app/consignment/page.tsx",
+    "client": false,
+    "fields": [
+      {
+        "id": "f9876e1e96c",
+        "title": "Title — Car Consignment in Utah",
+        "kind": "text",
+        "group": "seo",
+        "value": "Car Consignment in Utah",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f988b2f99ce",
+        "title": "Description — Let RevDistrict sell your car for you. Explore professional vehicle cons",
+        "kind": "text",
+        "group": "seo",
+        "value": "Let RevDistrict sell your car for you. Explore professional vehicle consignment in Midvale, Utah, and request a consultation.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f6bb24fdb61",
+        "title": "Src — /video/district-drive-loop.mp4",
+        "kind": "video",
+        "group": "media",
+        "value": "/video/district-drive-loop.mp4",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fa8bc1fd78c",
+        "title": "Poster — /images/district-detail.webp",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/district-detail.webp",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fc6b5834ed8",
+        "title": "Label — Consignment",
+        "kind": "text",
+        "group": "content",
+        "value": "Consignment",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f40daa61ab8",
+        "title": "Text — YOUR CAR. OUR EXPERTISE.",
+        "kind": "text",
+        "group": "content",
+        "value": "YOUR CAR. OUR EXPERTISE.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f5edc0791a2",
+        "title": "Text — We handle the sale.",
+        "kind": "text",
+        "group": "content",
+        "value": "We handle the sale.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f446d658e04",
+        "title": "Text — You get on with life.",
+        "kind": "text",
+        "group": "content",
+        "value": "You get on with life.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f182a2d1843",
+        "title": "Text — Let the professionals sell your car for you. Save the time, skip the bac",
+        "kind": "text",
+        "group": "content",
+        "value": "Let the professionals sell your car for you. Save the time, skip the back-and-forth, and put our experience to work toward a stronger sale.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f5c321728ae",
+        "title": "Href — #consign",
+        "kind": "link",
+        "group": "links",
+        "value": "#consign",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fcb1b5aa080",
+        "title": "Text — Let’s sell your car",
+        "kind": "text",
+        "group": "content",
+        "value": "Let’s sell your car",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f7eaf9bc527",
+        "title": "Text — SELL WITH REVDISTRICT",
+        "kind": "text",
+        "group": "content",
+        "value": "SELL WITH REVDISTRICT",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f33882a83d0",
+        "title": "Text — Less on your plate.",
+        "kind": "text",
+        "group": "content",
+        "value": "Less on your plate.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f474f449d24",
+        "title": "Text — More behind your sale.",
+        "kind": "text",
+        "group": "content",
+        "value": "More behind your sale.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f4a1a23d192",
+        "title": "Text — You’re getting the best price with professional presentation from people",
+        "kind": "text",
+        "group": "content",
+        "value": "You’re getting the best price with professional presentation from people who know how to sell cars.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f53c77c481a",
+        "title": "Text — 01 / MAKE A PLAN",
+        "kind": "text",
+        "group": "content",
+        "value": "01 / MAKE A PLAN",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f24f6a6fea3",
+        "title": "Text — Set it up to sell.",
+        "kind": "text",
+        "group": "content",
+        "value": "Set it up to sell.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f6c939effdd",
+        "title": "Text — We review your car together, discuss pricing and agree on the consignmen",
+        "kind": "text",
+        "group": "content",
+        "value": "We review your car together, discuss pricing and agree on the consignment terms before moving forward.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fadf36b57a4",
+        "title": "Text — 02 / LEAVE IT WITH US",
+        "kind": "text",
+        "group": "content",
+        "value": "02 / LEAVE IT WITH US",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f4d6109116c",
+        "title": "Text — We do the legwork.",
+        "kind": "text",
+        "group": "content",
+        "value": "We do the legwork.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f336b275ed0",
+        "title": "Text — Our team handles the presentation, buyer conversations and viewings, so ",
+        "kind": "text",
+        "group": "content",
+        "value": "Our team handles the presentation, buyer conversations and viewings, so selling doesn’t take over your schedule.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fd607e1f4ba",
+        "title": "Text — 03 / MAKE THE HANDOFF",
+        "kind": "text",
+        "group": "content",
+        "value": "03 / MAKE THE HANDOFF",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f5c7420a6a7",
+        "title": "Text — Finish with a team.",
+        "kind": "text",
+        "group": "content",
+        "value": "Finish with a team.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f260b1d1fda",
+        "title": "Text — When a buyer is ready, we help coordinate the sale and paperwork accordi",
+        "kind": "text",
+        "group": "content",
+        "value": "When a buyer is ready, we help coordinate the sale and paperwork according to the terms we agreed with you.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fb9448ee4cd",
+        "title": "Text — TELL US WHAT YOU’VE GOT",
+        "kind": "text",
+        "group": "content",
+        "value": "TELL US WHAT YOU’VE GOT",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "ff55db300d7",
+        "title": "Text — Your car deserves",
+        "kind": "text",
+        "group": "content",
+        "value": "Your car deserves",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f90c092791f",
+        "title": "Text — a good introduction.",
+        "kind": "text",
+        "group": "content",
+        "value": "a good introduction.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f1250dfe126",
+        "title": "Text — Share a few details and your selling goals. We’ll get in touch to discus",
+        "kind": "text",
+        "group": "content",
+        "value": "Share a few details and your selling goals. We’ll get in touch to discuss whether consignment is the right fit.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f9714a21c73",
+        "title": "Text — Sell, trade or consign?",
+        "kind": "text",
+        "group": "content",
+        "value": "Sell, trade or consign?",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fc1a8fc6a42",
+        "title": "Text — Consignment means we sell your car on your behalf. For a direct sale or ",
+        "kind": "text",
+        "group": "content",
+        "value": "Consignment means we sell your car on your behalf. For a direct sale or a trade toward your next vehicle, use our Sell / Trade form.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f1364f3b6f6",
+        "title": "Href — /sell-your-vehicle",
+        "kind": "link",
+        "group": "links",
+        "value": "/sell-your-vehicle",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f30149f12d6",
+        "title": "Text — Explore Sell / Trade",
+        "kind": "text",
+        "group": "content",
+        "value": "Explore Sell / Trade ",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f15b4f158a0",
+        "title": "Text — BEFORE WE GET STARTED",
+        "kind": "text",
+        "group": "content",
+        "value": "BEFORE WE GET STARTED",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fe95408db55",
+        "title": "Text — A few good",
+        "kind": "text",
+        "group": "content",
+        "value": "A few good",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f5f26daa76e",
+        "title": "Text — questions.",
+        "kind": "text",
+        "group": "content",
+        "value": "questions.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f922af4beeb",
+        "title": "Q — How much will my car sell for?",
+        "kind": "text",
+        "group": "content",
+        "value": "How much will my car sell for?",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "ffdcaac0309",
+        "title": "A — We’ll recommend a price based on your car, the market and your goals. Yo",
+        "kind": "text",
+        "group": "content",
+        "value": "We’ll recommend a price based on your car, the market and your goals. You decide the asking price and the lowest offer you’re comfortable accepting. We’ll bring every offer to you, so you always have the final say on whether to accept or decline.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f8be07e211c",
+        "title": "Q — What are the fees and terms?",
+        "kind": "text",
+        "group": "content",
+        "value": "What are the fees and terms?",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fb29efba09b",
+        "title": "A — We keep it simple and transparent. We’ll walk you through the fees, time",
+        "kind": "text",
+        "group": "content",
+        "value": "We keep it simple and transparent. We’ll walk you through the fees, timeline and payment process together, answer your questions and put everything in writing before you get started. You’ll know exactly what to expect while our team takes care of the sale.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f63452f04bf",
+        "title": "Q — What if I still have a loan?",
+        "kind": "text",
+        "group": "content",
+        "value": "What if I still have a loan?",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f4cae57d7da",
+        "title": "A — Still have a loan? We work with this all the time, and we’re happy to he",
+        "kind": "text",
+        "group": "content",
+        "value": "Still have a loan? We work with this all the time, and we’re happy to help. Share your approximate payoff balance, and we’ll walk you through the lender and title steps to keep your sale moving smoothly.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      }
+    ]
+  },
+  {
+    "id": "contact-us",
+    "title": "Contact Us",
+    "file": "src/app/contact-us/page.tsx",
+    "client": false,
+    "fields": [
+      {
+        "id": "ffee17400a7",
+        "title": "Title — Let’s talk | Visit our Midvale showroom",
+        "kind": "text",
+        "group": "seo",
+        "value": "Let’s talk | Visit our Midvale showroom",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fcf272ad994",
+        "title": "Src — /video/district-people-loop.mp4",
+        "kind": "video",
+        "group": "media",
+        "value": "/video/district-people-loop.mp4",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fc666b3ace1",
+        "title": "Poster — /images/district-culture.webp",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/district-culture.webp",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fc67176f331",
+        "title": "Label — Contact Us",
+        "kind": "text",
+        "group": "content",
+        "value": "Contact Us",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f02fd1e2b11",
+        "title": "Text — REAL PEOPLE. RIGHT HERE.",
+        "kind": "text",
+        "group": "content",
+        "value": "REAL PEOPLE. RIGHT HERE.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fa1e474ba66",
+        "title": "Text — A conversation.",
+        "kind": "text",
+        "group": "content",
+        "value": "A conversation.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fc829ee85a2",
+        "title": "Text — Not a sales pitch.",
+        "kind": "text",
+        "group": "content",
+        "value": "Not a sales pitch.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f949673eb5c",
+        "title": "Text — Come for a closer look. Stay for a conversation.",
+        "kind": "text",
+        "group": "content",
+        "value": "Come for a closer look. Stay for a conversation.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f02ced7e239",
+        "title": "Text — Let’s talk.",
+        "kind": "text",
+        "group": "content",
+        "value": "Let’s talk.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fc572db9150",
+        "title": "Text — A question about a car, a trade, or your next move? You’re in the right ",
+        "kind": "text",
+        "group": "content",
+        "value": "A question about a car, a trade, or your next move? You’re in the right place.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f83e294e35b",
+        "title": "Text — CALL THE TEAM",
+        "kind": "text",
+        "group": "content",
+        "value": "CALL THE TEAM",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fe07c7588de",
+        "title": "Href — /contact-us/text",
+        "kind": "link",
+        "group": "links",
+        "value": "/contact-us/text",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fc11fbd9eaf",
+        "title": "Text — START WITH A TEXT",
+        "kind": "text",
+        "group": "content",
+        "value": "START WITH A TEXT",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fe439e2a268",
+        "title": "Text — Request a text back",
+        "kind": "text",
+        "group": "content",
+        "value": "Request a text back",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fa2a2513a54",
+        "title": "Text — DROP US A LINE",
+        "kind": "text",
+        "group": "content",
+        "value": "DROP US A LINE",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f095e5acf90",
+        "title": "Text — COME ON OVER",
+        "kind": "text",
+        "group": "content",
+        "value": "COME ON OVER",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f8b350ce3e3",
+        "title": "Text — SHOWROOM HOURS",
+        "kind": "text",
+        "group": "content",
+        "value": "SHOWROOM HOURS",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f06ab6a8dc8",
+        "title": "Text — Monday–Saturday",
+        "kind": "text",
+        "group": "content",
+        "value": "Monday–Saturday",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fca54988aad",
+        "title": "Text — 9:00 AM–8:00 PM",
+        "kind": "text",
+        "group": "content",
+        "value": "9:00 AM–8:00 PM",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "feefd03cd7e",
+        "title": "Text — Sunday",
+        "kind": "text",
+        "group": "content",
+        "value": "Sunday",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f5164dc1f05",
+        "title": "Text — Closed",
+        "kind": "text",
+        "group": "content",
+        "value": "Closed",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fe0c882236f",
+        "title": "Text — What’s on your mind?",
+        "kind": "text",
+        "group": "content",
+        "value": "What’s on your mind?",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f360c2ad35c",
+        "title": "Title — RevDistrict showroom location in Midvale, Utah",
+        "kind": "text",
+        "group": "content",
+        "value": "RevDistrict showroom location in Midvale, Utah",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "ff446617a72",
+        "title": "Src — https://maps.google.com/maps?q=7036%20S%20High%20Tech%20Dr%20Midvale%20U",
+        "kind": "link",
+        "group": "links",
+        "value": "https://maps.google.com/maps?q=7036%20S%20High%20Tech%20Dr%20Midvale%20UT%2084047&t=&z=14&ie=UTF8&iwloc=&output=embed",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f24b70f54f3",
+        "title": "Text — THE DISTRICT / MIDVALE",
+        "kind": "text",
+        "group": "content",
+        "value": "THE DISTRICT / MIDVALE",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f5ea1eab70f",
+        "title": "Text — See you here.",
+        "kind": "text",
+        "group": "content",
+        "value": "See you here.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fc83436bd06",
+        "title": "Text — Get directions",
+        "kind": "text",
+        "group": "content",
+        "value": "Get directions ",
+        "maxLength": 500,
+        "imageWidth": 1920
+      }
+    ]
+  },
+  {
+    "id": "contact-us-text",
+    "title": "Contact Us Text",
+    "file": "src/app/contact-us/text/page.tsx",
+    "client": false,
+    "fields": [
+      {
+        "id": "f6a9aa3bf3d",
+        "title": "Title — Text the RevDistrict Team",
+        "kind": "text",
+        "group": "seo",
+        "value": "Text the RevDistrict Team",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f750471d3ec",
+        "title": "Href — /contact-us",
+        "kind": "link",
+        "group": "links",
+        "value": "/contact-us",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f1ff7bb2561",
+        "title": "Text — Contact options",
+        "kind": "text",
+        "group": "content",
+        "value": " Contact options",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fb85829cd38",
+        "title": "Text — A CONVERSATION, YOUR WAY",
+        "kind": "text",
+        "group": "content",
+        "value": "A CONVERSATION, YOUR WAY",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f8160dc8f5b",
+        "title": "Text — Start with",
+        "kind": "text",
+        "group": "content",
+        "value": "Start with",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f00de0ea3a5",
+        "title": "Text — a text.",
+        "kind": "text",
+        "group": "content",
+        "value": "a text.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "ffc6d25e574",
+        "title": "Text — Leave your mobile number and a little about what you’re looking for. The",
+        "kind": "text",
+        "group": "content",
+        "value": "Leave your mobile number and a little about what you’re looking for. The team will text you back. Prefer to start in your messaging app?",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f5faf1fb521",
+        "title": "Text — Text",
+        "kind": "text",
+        "group": "content",
+        "value": "Text ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "error",
+    "title": "Error",
+    "file": "src/app/error.tsx",
+    "client": true,
+    "fields": [
+      {
+        "id": "fd16d79f27c",
+        "title": "Text — LET’S GET YOU BACK ON THE ROAD",
+        "kind": "text",
+        "group": "content",
+        "value": "LET’S GET YOU BACK ON THE ROAD",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f79652479d7",
+        "title": "Text — A short",
+        "kind": "text",
+        "group": "content",
+        "value": "A short",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f0c11811f45",
+        "title": "Text — pit stop.",
+        "kind": "text",
+        "group": "content",
+        "value": "pit stop.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fd232bb1e9d",
+        "title": "Text — We couldn’t load this page. Please try again, or call the team for curre",
+        "kind": "text",
+        "group": "content",
+        "value": "We couldn’t load this page. Please try again, or call the team for current vehicle information.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f19b365c691",
+        "title": "Text — Try again",
+        "kind": "text",
+        "group": "content",
+        "value": "Try again",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "financing-apply",
+    "title": "Financing Apply",
+    "file": "src/app/financing/apply/page.tsx",
+    "client": false,
+    "fields": [
+      {
+        "id": "f112c0138ed",
+        "title": "Title — Credit Application",
+        "kind": "text",
+        "group": "seo",
+        "value": "Credit Application",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f550579c0e8",
+        "title": "Href — /financing",
+        "kind": "link",
+        "group": "links",
+        "value": "/financing",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f80e5d14907",
+        "title": "Text — Back to financing",
+        "kind": "text",
+        "group": "content",
+        "value": " Back to financing",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f4e6c278f46",
+        "title": "Text — THE NEXT STEP, TOGETHER",
+        "kind": "text",
+        "group": "content",
+        "value": "THE NEXT STEP, TOGETHER",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f2708d5751a",
+        "title": "Text — A plan for",
+        "kind": "text",
+        "group": "content",
+        "value": "A plan for",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7e042f6d45",
+        "title": "Text — your next car.",
+        "kind": "text",
+        "group": "content",
+        "value": "your next car.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f61b5af3eed",
+        "title": "Text — Complete your application right here. We’ll help you explore financing f",
+        "kind": "text",
+        "group": "content",
+        "value": "Complete your application right here. We’ll help you explore financing for your situation, from established credit to buy here, pay here.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f41e3866f43",
+        "title": "Text — Apply directly with The Used Car Factory through dealr.cloud. Review the",
+        "kind": "text",
+        "group": "content",
+        "value": "Apply directly with The Used Car Factory through dealr.cloud. Review the terms and authorizations in the application before submitting.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f19a9c2258f",
+        "title": "Text — Interested in the",
+        "kind": "text",
+        "group": "content",
+        "value": "Interested in the ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fcbaba291ac",
+        "title": "Text — ? Choose that vehicle in the application below.",
+        "kind": "text",
+        "group": "content",
+        "value": "? Choose that vehicle in the application below.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "ffe81943577",
+        "title": "Text — Open application in a new tab",
+        "kind": "text",
+        "group": "content",
+        "value": "Open application in a new tab ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fe0c7bfbbb0",
+        "title": "Title — Credit Application",
+        "kind": "text",
+        "group": "content",
+        "value": "Credit Application",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f6e72b778e6",
+        "title": "Text — Need help applying? Call",
+        "kind": "text",
+        "group": "content",
+        "value": "Need help applying? Call ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7c0746cbad",
+        "title": "Text — . If the form doesn’t load here, use the link above to open it directly.",
+        "kind": "text",
+        "group": "content",
+        "value": ". If the form doesn’t load here, use the link above to open it directly.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "financing",
+    "title": "Financing",
+    "file": "src/app/financing/page.tsx",
+    "client": false,
+    "fields": [
+      {
+        "id": "f12b1725acf",
+        "title": "Title — Financing your next chapter",
+        "kind": "text",
+        "group": "seo",
+        "value": "Financing your next chapter",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "ff4d2f0f8e2",
+        "title": "Src — /video/district-cabin-loop.mp4",
+        "kind": "video",
+        "group": "media",
+        "value": "/video/district-cabin-loop.mp4",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f8a5cc433d8",
+        "title": "Poster — /images/district-interior.webp",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/district-interior.webp",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f7d045d47f7",
+        "title": "Label — Financing",
+        "kind": "text",
+        "group": "content",
+        "value": "Financing",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f33c0308235",
+        "title": "Text — THE ROAD AHEAD",
+        "kind": "text",
+        "group": "content",
+        "value": "THE ROAD AHEAD",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f43b4f2af76",
+        "title": "Text — Your next car.",
+        "kind": "text",
+        "group": "content",
+        "value": "Your next car.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "ff77c35a076",
+        "title": "Text — A plan that fits.",
+        "kind": "text",
+        "group": "content",
+        "value": "A plan that fits.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "feb3f3226ff",
+        "title": "Text — Great credit, a fresh start, or somewhere in between. We offer financing",
+        "kind": "text",
+        "group": "content",
+        "value": "Great credit, a fresh start, or somewhere in between. We offer financing options through buy here, pay here. Let’s find the path that fits your situation.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fcde6f228b7",
+        "title": "Href — /financing/apply",
+        "kind": "link",
+        "group": "links",
+        "value": "/financing/apply",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f9488bd0af4",
+        "title": "Text — Start your application",
+        "kind": "text",
+        "group": "content",
+        "value": "Start your application",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "febc4af549e",
+        "title": "Text — Apply right here. Individual and joint applications.",
+        "kind": "text",
+        "group": "content",
+        "value": "Apply right here. Individual and joint applications.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f0f12cf7fdc",
+        "title": "Text — MORE THAN ONE WAY FORWARD",
+        "kind": "text",
+        "group": "content",
+        "value": "MORE THAN ONE WAY FORWARD",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "feb038b43a2",
+        "title": "Text — Different credit.",
+        "kind": "text",
+        "group": "content",
+        "value": "Different credit.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f8cff1210b2",
+        "title": "Text — Real options.",
+        "kind": "text",
+        "group": "content",
+        "value": "Real options.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f86cb78670d",
+        "title": "Text — Tell us where you are today.",
+        "kind": "text",
+        "group": "content",
+        "value": "Tell us where you are today.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fe785ad753c",
+        "title": "Text — We’ll help you explore the next step.",
+        "kind": "text",
+        "group": "content",
+        "value": "We’ll help you explore the next step.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "ffa089550b5",
+        "title": "Text — 01 / ESTABLISHED CREDIT",
+        "kind": "text",
+        "group": "content",
+        "value": "01 / ESTABLISHED CREDIT",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f6d355e9509",
+        "title": "Text — Build on a strong start.",
+        "kind": "text",
+        "group": "content",
+        "value": "Build on a strong start.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f838ece8772",
+        "title": "Text — Explore financing options for your next vehicle and talk through availab",
+        "kind": "text",
+        "group": "content",
+        "value": "Explore financing options for your next vehicle and talk through available rates, down payments and loan terms with the team.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f90a1b4a097",
+        "title": "Text — 02 / BUILDING OR REBUILDING",
+        "kind": "text",
+        "group": "content",
+        "value": "02 / BUILDING OR REBUILDING",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f11e2f116da",
+        "title": "Text — Start a conversation.",
+        "kind": "text",
+        "group": "content",
+        "value": "Start a conversation.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fbaa3eebc13",
+        "title": "Text — First-time buyer or working through a credit setback? Tell us about your",
+        "kind": "text",
+        "group": "content",
+        "value": "First-time buyer or working through a credit setback? Tell us about your situation so we can discuss the programs available to you.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f0507a10552",
+        "title": "Text — 03 / BUY HERE, PAY HERE",
+        "kind": "text",
+        "group": "content",
+        "value": "03 / BUY HERE, PAY HERE",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fded5a68888",
+        "title": "Text — Another way forward.",
+        "kind": "text",
+        "group": "content",
+        "value": "Another way forward.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fed0f65ca25",
+        "title": "Text — Ask about our buy here, pay here options and how payments through the de",
+        "kind": "text",
+        "group": "content",
+        "value": "Ask about our buy here, pay here options and how payments through the dealership can work for your purchase.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f9ea3543123",
+        "title": "Text — Financing is subject to application review and approval. Program availab",
+        "kind": "text",
+        "group": "content",
+        "value": "Financing is subject to application review and approval. Program availability, vehicle eligibility, down payment, rates and terms vary.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fee44f1c5a8",
+        "title": "Text — From possibility",
+        "kind": "text",
+        "group": "content",
+        "value": "From possibility",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f810bd7777a",
+        "title": "Text — to your driveway.",
+        "kind": "text",
+        "group": "content",
+        "value": "to your driveway.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f00a9e01abe",
+        "title": "Text — Your next step is to get pre-approved.",
+        "kind": "text",
+        "group": "content",
+        "value": "Your next step is to get pre-approved.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fa6753a61ff",
+        "title": "Text — Bring your questions. That’s what we’re here for.",
+        "kind": "text",
+        "group": "content",
+        "value": "Bring your questions. That’s what we’re here for.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f443c023224",
+        "title": "Text — 01",
+        "kind": "text",
+        "group": "content",
+        "value": "01",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fc15f7d9da0",
+        "title": "Text — Get Approved.",
+        "kind": "text",
+        "group": "content",
+        "value": "Get Approved.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f2f60bf92a2",
+        "title": "Text — Let’s get started on your pre-approval. Complete your application and we",
+        "kind": "text",
+        "group": "content",
+        "value": "Let’s get started on your pre-approval. Complete your application and we’ll help you explore a plan that fits your budget.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fe970d5a751",
+        "title": "Href — /financing/apply",
+        "kind": "link",
+        "group": "links",
+        "value": "/financing/apply",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f900b3a3faf",
+        "title": "Text — Start your application",
+        "kind": "text",
+        "group": "content",
+        "value": "Start your application",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f89489d71b4",
+        "title": "Text — 02",
+        "kind": "text",
+        "group": "content",
+        "value": "02",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f149734f175",
+        "title": "Text — Explore your options.",
+        "kind": "text",
+        "group": "content",
+        "value": "Explore your options.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f6efd9e773a",
+        "title": "Text — We’ll review your application together and talk through the financing op",
+        "kind": "text",
+        "group": "content",
+        "value": "We’ll review your application together and talk through the financing options available for your next vehicle.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f567dce00b7",
+        "title": "Text — 03",
+        "kind": "text",
+        "group": "content",
+        "value": "03",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f59626c20c4",
+        "title": "Text — Know the numbers.",
+        "kind": "text",
+        "group": "content",
+        "value": "Know the numbers.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fbfa2756c62",
+        "title": "Text — Review available lender terms with the team. Ask about the rate, total c",
+        "kind": "text",
+        "group": "content",
+        "value": "Review available lender terms with the team. Ask about the rate, total cost, down payment, and monthly payment.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "ffe3231c919",
+        "title": "Text — Good questions.",
+        "kind": "text",
+        "group": "content",
+        "value": "Good questions.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f0732c2dac5",
+        "title": "Text — Straight answers.",
+        "kind": "text",
+        "group": "content",
+        "value": "Straight answers.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f5eee10ce40",
+        "title": "Src — /images/district-people.webp",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/district-people.webp",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f51197fc786",
+        "title": "Alt — A member of the RevDistrict team in the showroom",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "A member of the RevDistrict team in the showroom",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f997cfcd940",
+        "title": "Text — REAL PEOPLE. EVERY STEP OF THE WAY.",
+        "kind": "text",
+        "group": "content",
+        "value": "REAL PEOPLE. EVERY STEP OF THE WAY.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f6f0a6aa133",
+        "title": "Q — Will the calculator affect my credit?",
+        "kind": "text",
+        "group": "content",
+        "value": "Will the calculator affect my credit?",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f7a3b9b7032",
+        "title": "A — No. The calculator runs in your browser and does not check your credit o",
+        "kind": "text",
+        "group": "content",
+        "value": "No. The calculator runs in your browser and does not check your credit or send your financial inputs to us. It is an illustration, not a financing offer.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f7c480eaf23",
+        "title": "Q — What will I need to apply?",
+        "kind": "text",
+        "group": "content",
+        "value": "What will I need to apply?",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f8e82aad544",
+        "title": "Text — The",
+        "kind": "text",
+        "group": "content",
+        "value": "The",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f9ff0bb0bb2",
+        "title": "Href — /financing/apply",
+        "kind": "link",
+        "group": "links",
+        "value": "/financing/apply",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f4b8f42f8da",
+        "title": "Text — secure application",
+        "kind": "text",
+        "group": "content",
+        "value": "secure application",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f287e56c49e",
+        "title": "Text — asks for identity and contact details, residence history, employment and",
+        "kind": "text",
+        "group": "content",
+        "value": "asks for identity and contact details, residence history, employment and income, and optional trade-in or co-applicant information. The team or lender may ask for supporting documents. Submit sensitive information only through the secure application.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f833382c6a0",
+        "title": "Q — Can I trade in my current vehicle?",
+        "kind": "text",
+        "group": "content",
+        "value": "Can I trade in my current vehicle?",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f675ef34efa",
+        "title": "Text — Yes. Start with our",
+        "kind": "text",
+        "group": "content",
+        "value": "Yes. Start with our",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fe583106ef3",
+        "title": "Href — /sell-your-vehicle#trade-form",
+        "kind": "link",
+        "group": "links",
+        "value": "/sell-your-vehicle#trade-form",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f3597c6e481",
+        "title": "Text — sell or trade form",
+        "kind": "text",
+        "group": "content",
+        "value": "sell or trade form",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fa50a71ebfd",
+        "title": "Text — and tell us about your vehicle. Final trade value and any loan payoff ar",
+        "kind": "text",
+        "group": "content",
+        "value": "and tell us about your vehicle. Final trade value and any loan payoff are confirmed with the team after inspection.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f0b437688ed",
+        "title": "Q — Do you offer buy here, pay here?",
+        "kind": "text",
+        "group": "content",
+        "value": "Do you offer buy here, pay here?",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f130c0caf71",
+        "title": "A — Yes. Ask the team about our buy here, pay here options, eligible vehicle",
+        "kind": "text",
+        "group": "content",
+        "value": "Yes. Ask the team about our buy here, pay here options, eligible vehicles, down payments and payment schedules. Availability and terms depend on your application and vehicle.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f93bbde9a98",
+        "title": "Q — Is financing guaranteed?",
+        "kind": "text",
+        "group": "content",
+        "value": "Is financing guaranteed?",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f7290272e52",
+        "title": "A — No. Financing, rates, and terms are subject to lender review and approva",
+        "kind": "text",
+        "group": "content",
+        "value": "No. Financing, rates, and terms are subject to lender review and approval. The team can talk through your situation and the options available.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f2c6adaae4b",
+        "title": "Text — Let’s talk numbers.",
+        "kind": "text",
+        "group": "content",
+        "value": "Let’s talk numbers.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f113f3c7fbc",
+        "title": "Text — Human to human.",
+        "kind": "text",
+        "group": "content",
+        "value": "Human to human.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f1871634563",
+        "title": "Href — /contact-us",
+        "kind": "link",
+        "group": "links",
+        "value": "/contact-us",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f2db0a25ece",
+        "title": "Text — Let’s talk",
+        "kind": "text",
+        "group": "content",
+        "value": "Let’s talk",
+        "maxLength": 500,
+        "imageWidth": 1920
+      }
+    ]
+  },
+  {
+    "id": "financing-terms",
+    "title": "Financing Terms",
+    "file": "src/app/financing/terms/page.tsx",
+    "client": false,
+    "fields": [
+      {
+        "id": "fc34a402261",
+        "title": "Title — Credit Application Terms",
+        "kind": "text",
+        "group": "seo",
+        "value": "Credit Application Terms",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f3830f3399b",
+        "title": "Text — KNOW WHAT YOU’RE AGREEING TO",
+        "kind": "text",
+        "group": "content",
+        "value": "KNOW WHAT YOU’RE AGREEING TO",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7b113d36cd",
+        "title": "Text — Application terms.",
+        "kind": "text",
+        "group": "content",
+        "value": "Application terms.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fd83ce79edc",
+        "title": "Text — Please review this information before submitting a credit application. T",
+        "kind": "text",
+        "group": "content",
+        "value": "Please review this information before submitting a credit application. The application contains the dealership’s current terms and authorizations.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fa5a0c03439",
+        "title": "Text — Review the application’s terms",
+        "kind": "text",
+        "group": "content",
+        "value": "Review the application’s terms",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f09b2e7b875",
+        "title": "Text — The Used Car Factory’s credit application is provided through dealr.clou",
+        "kind": "text",
+        "group": "content",
+        "value": "The Used Car Factory’s credit application is provided through dealr.cloud. Review its disclosures, privacy information and authorizations before entering and submitting your information. Those terms are displayed within the application itself.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fff150b487a",
+        "title": "Text — What happens after you apply",
+        "kind": "text",
+        "group": "content",
+        "value": "What happens after you apply",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f07b6a69fe6",
+        "title": "Text — The dealership and its approved financing providers review the informati",
+        "kind": "text",
+        "group": "content",
+        "value": "The dealership and its approved financing providers review the information you submit. They may request documents or contact you to verify details. An application, payment estimate or confirmation of receipt is not a financing approval, rate offer, reservation or purchase agreement. Available programs and terms depend on review of your application and the vehicle.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fd2ba05f30b",
+        "title": "Text — Information used for your application",
+        "kind": "text",
+        "group": "content",
+        "value": "Information used for your application",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f632c50eb2e",
+        "title": "Text — The application requests contact and identity details, residence and emp",
+        "kind": "text",
+        "group": "content",
+        "value": "The application requests contact and identity details, residence and employment history, income, and optional vehicle and trade-in information. When authorized, consumer reports and verification information may also be used to assess financing. See our",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f1095fc72b6",
+        "title": "Href — /privacy-policy",
+        "kind": "link",
+        "group": "links",
+        "value": "/privacy-policy",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f1dd7d18400",
+        "title": "Text — privacy notice",
+        "kind": "text",
+        "group": "content",
+        "value": "privacy notice",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f47a1e0721a",
+        "title": "Text — for information about website data handling and contact the dealership f",
+        "kind": "text",
+        "group": "content",
+        "value": " for information about website data handling and contact the dealership for its financial privacy disclosures.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f0b447d0664",
+        "title": "Text — Joint applications",
+        "kind": "text",
+        "group": "content",
+        "value": "Joint applications",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f91874780d3",
+        "title": "Text — Choose a joint application only when both people intend to apply togethe",
+        "kind": "text",
+        "group": "content",
+        "value": "Choose a joint application only when both people intend to apply together. The co-applicant should enter their own information and provide their own authorization. Do not submit another person’s information without their participation and consent.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fb41e9b8f87",
+        "title": "Text — Communication and corrections",
+        "kind": "text",
+        "group": "content",
+        "value": "Communication and corrections",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fd57c033690",
+        "title": "Text — The team may contact you about your application. If you need to correct ",
+        "kind": "text",
+        "group": "content",
+        "value": "The team may contact you about your application. If you need to correct information or are unsure whether an application was received, call ",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f48d6960317",
+        "title": "Text — before submitting again. Do not email Social Security numbers or other s",
+        "kind": "text",
+        "group": "content",
+        "value": " before submitting again. Do not email Social Security numbers or other sensitive financial information.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f9a1cddce46",
+        "title": "Href — /financing/apply",
+        "kind": "link",
+        "group": "links",
+        "value": "/financing/apply",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f3ffcee7e2b",
+        "title": "Text — Go to the application",
+        "kind": "text",
+        "group": "content",
+        "value": "Go to the application",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "inventory-vehicle-detail",
+    "title": "Inventory Vehicle Detail",
+    "file": "src/app/inventory/[...vehicle]/page.tsx",
+    "client": false,
+    "fields": [
+      {
+        "id": "f0c6374dc7f",
+        "title": "Title — Vehicle not found",
+        "kind": "text",
+        "group": "content",
+        "value": "Vehicle not found",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f1ddcc24923",
+        "title": "Label — MILEAGE",
+        "kind": "text",
+        "group": "content",
+        "value": "MILEAGE",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f49a65990a6",
+        "title": "Label — ENGINE",
+        "kind": "text",
+        "group": "content",
+        "value": "ENGINE",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f09a3484f83",
+        "title": "Label — TRANSMISSION",
+        "kind": "text",
+        "group": "content",
+        "value": "TRANSMISSION",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f272b726c52",
+        "title": "Label — DRIVETRAIN",
+        "kind": "text",
+        "group": "content",
+        "value": "DRIVETRAIN",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f5fdeac8489",
+        "title": "Label — EXTERIOR",
+        "kind": "text",
+        "group": "content",
+        "value": "EXTERIOR",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f71b309b417",
+        "title": "Label — INTERIOR",
+        "kind": "text",
+        "group": "content",
+        "value": "INTERIOR",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f901d991688",
+        "title": "Label — STOCK NUMBER",
+        "kind": "text",
+        "group": "content",
+        "value": "STOCK NUMBER",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f1d6e652b5e",
+        "title": "Label — VIN",
+        "kind": "text",
+        "group": "content",
+        "value": "VIN",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "faa7a1b0114",
+        "title": "Href — /inventory",
+        "kind": "link",
+        "group": "links",
+        "value": "/inventory",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7b20728e28",
+        "title": "Text — Back to inventory",
+        "kind": "text",
+        "group": "content",
+        "value": " Back to inventory",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fed973d577b",
+        "title": "Text — ASKING PRICE",
+        "kind": "text",
+        "group": "content",
+        "value": "ASKING PRICE",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f5150a23eb6",
+        "title": "Label — Call for price",
+        "kind": "text",
+        "group": "content",
+        "value": "Call for price",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f41d2ab3341",
+        "title": "Text — Plus taxes, registration and applicable fees",
+        "kind": "text",
+        "group": "content",
+        "value": "Plus taxes, registration and applicable fees",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f34853e1b76",
+        "title": "Aria Label — Vehicle sections",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Vehicle sections",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f9169ad5af5",
+        "title": "Href — #overview",
+        "kind": "link",
+        "group": "links",
+        "value": "#overview",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f40e221f101",
+        "title": "Text — Overview",
+        "kind": "text",
+        "group": "content",
+        "value": "Overview",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f5d869e6928",
+        "title": "Href — #details",
+        "kind": "link",
+        "group": "links",
+        "value": "#details",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fa912d3b74d",
+        "title": "Text — The details",
+        "kind": "text",
+        "group": "content",
+        "value": "The details",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f36fa891894",
+        "title": "Href — #inquire",
+        "kind": "link",
+        "group": "links",
+        "value": "#inquire",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f84e06fd240",
+        "title": "Text — Make it yours",
+        "kind": "text",
+        "group": "content",
+        "value": "Make it yours",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f4b13b4c021",
+        "title": "Text — MEET YOUR NEXT CHAPTER",
+        "kind": "text",
+        "group": "content",
+        "value": "MEET YOUR NEXT CHAPTER",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f279dc8a07a",
+        "title": "Text — Worth a closer look.",
+        "kind": "text",
+        "group": "content",
+        "value": "Worth a closer look.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f94ab3088b5",
+        "title": "Text — Explore this",
+        "kind": "text",
+        "group": "content",
+        "value": "Explore this ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f15a30f2b0e",
+        "title": "Text — in person at our Midvale showroom. Ask our team about its condition, his",
+        "kind": "text",
+        "group": "content",
+        "value": " in person at our Midvale showroom. Ask our team about its condition, history, features, and availability.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f199fedb993",
+        "title": "Text — Know the story.",
+        "kind": "text",
+        "group": "content",
+        "value": "Know the story.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fb33556973b",
+        "title": "Text — View the CARFAX vehicle history report",
+        "kind": "text",
+        "group": "content",
+        "value": "View the CARFAX vehicle history report",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fa0554f5a24",
+        "title": "Text — All in the details.",
+        "kind": "text",
+        "group": "content",
+        "value": "All in the details.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fb731ea0d68",
+        "title": "Text — Equipment lists reflect original specifications. Confirm installed featu",
+        "kind": "text",
+        "group": "content",
+        "value": "Equipment lists reflect original specifications. Confirm installed features, vehicle condition, and any remaining warranty with the team.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f9d99a09e39",
+        "title": "Text — LESS BACK AND FORTH. MORE BEHIND THE WHEEL.",
+        "kind": "text",
+        "group": "content",
+        "value": "LESS BACK AND FORTH. MORE BEHIND THE WHEEL.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f36a9d7d9a8",
+        "title": "Text — Let’s make",
+        "kind": "text",
+        "group": "content",
+        "value": "Let’s make",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f79432bab15",
+        "title": "Text — an introduction.",
+        "kind": "text",
+        "group": "content",
+        "value": "an introduction.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f511994a553",
+        "title": "Text — YOUR NEXT MOVE",
+        "kind": "text",
+        "group": "content",
+        "value": "YOUR NEXT MOVE",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fdb45c5cdaa",
+        "title": "Text — Some things are",
+        "kind": "text",
+        "group": "content",
+        "value": "Some things are",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f79b657b9b4",
+        "title": "Text — better in person.",
+        "kind": "text",
+        "group": "content",
+        "value": "better in person.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fa56d35443a",
+        "title": "Text — Get a closer look. Ask every question. See how it feels from the driver’",
+        "kind": "text",
+        "group": "content",
+        "value": "Get a closer look. Ask every question. See how it feels from the driver’s seat.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fb05a6c1870",
+        "title": "Href — #test-drive",
+        "kind": "link",
+        "group": "links",
+        "value": "#test-drive",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f5bb03f0d3e",
+        "title": "Text — Request a test drive",
+        "kind": "text",
+        "group": "content",
+        "value": "Request a test drive",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fc9bf1fae6f",
+        "title": "Text — Call the team",
+        "kind": "text",
+        "group": "content",
+        "value": "Call the team",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f015473269f",
+        "title": "Href — /contact-us/text",
+        "kind": "link",
+        "group": "links",
+        "value": "/contact-us/text",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fe49adc617e",
+        "title": "Text — Text us",
+        "kind": "text",
+        "group": "content",
+        "value": "Text us",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f2f3d502f29",
+        "title": "Text — MIDVALE, UTAH · MON–SAT 9AM–8PM",
+        "kind": "text",
+        "group": "content",
+        "value": "MIDVALE, UTAH · MON–SAT 9AM–8PM",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fc7fdb8d029",
+        "title": "Href — /sell-your-vehicle",
+        "kind": "link",
+        "group": "links",
+        "value": "/sell-your-vehicle",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7f093622c3",
+        "title": "Text — TRADING UP?",
+        "kind": "text",
+        "group": "content",
+        "value": "TRADING UP?",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f8c03d56dc1",
+        "title": "Text — Your current car",
+        "kind": "text",
+        "group": "content",
+        "value": "Your current car",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f76e7f66a6d",
+        "title": "Text — is a great start.",
+        "kind": "text",
+        "group": "content",
+        "value": "is a great start.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fe154ac7e31",
+        "title": "Text — Keep the possibilities open.",
+        "kind": "text",
+        "group": "content",
+        "value": "Keep the possibilities open.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fa5513e461c",
+        "title": "Href — /inventory",
+        "kind": "link",
+        "group": "links",
+        "value": "/inventory",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f965cb96cea",
+        "title": "Text — Explore inventory",
+        "kind": "text",
+        "group": "content",
+        "value": "Explore inventory",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f039b07ff15",
+        "title": "Label — Call for price",
+        "kind": "text",
+        "group": "content",
+        "value": "Call for price",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fcc58ee6df8",
+        "title": "Href — #inquire",
+        "kind": "link",
+        "group": "links",
+        "value": "#inquire",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f4543f91ea8",
+        "title": "Text — Make it yours",
+        "kind": "text",
+        "group": "content",
+        "value": "Make it yours ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "on_request",
+        "title": "On request",
+        "kind": "text",
+        "group": "content",
+        "value": "On request",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "ask_team",
+        "title": "Ask the team",
+        "kind": "text",
+        "group": "content",
+        "value": "Ask the team",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "mileage_units",
+        "title": "{0} mi",
+        "kind": "text",
+        "group": "content",
+        "value": "{0} mi",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "seo_description",
+        "title": "Explore the {0} at RevDistrict, Midvale, Utah. {1}View photos, specifications, and request",
+        "kind": "text",
+        "group": "content",
+        "value": "Explore the {0} at RevDistrict, Midvale, Utah. {1}View photos, specifications, and request a test drive.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "inventory",
+    "title": "Inventory",
+    "file": "src/app/inventory/page.tsx",
+    "client": false,
+    "fields": [
+      {
+        "id": "f9b633711e0",
+        "title": "Title — Find your next drive",
+        "kind": "text",
+        "group": "seo",
+        "value": "Find your next drive",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f1ffa1a8fde",
+        "title": "Description — Explore used cars, trucks, SUVs and performance cars at RevDistrict in M",
+        "kind": "text",
+        "group": "seo",
+        "value": "Explore used cars, trucks, SUVs and performance cars at RevDistrict in Midvale, Utah.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f5c35ddb6a4",
+        "title": "Src — /video/district-cabin-loop.mp4",
+        "kind": "video",
+        "group": "media",
+        "value": "/video/district-cabin-loop.mp4",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fd3130dcf4a",
+        "title": "Poster — /images/district-bmw.webp",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/district-bmw.webp",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fc698c807d5",
+        "title": "Label — Inventory",
+        "kind": "text",
+        "group": "content",
+        "value": "Inventory",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f01f1faf881",
+        "title": "Text — THE REVDISTRICT COLLECTION",
+        "kind": "text",
+        "group": "content",
+        "value": "THE REVDISTRICT COLLECTION",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f68dc3fc5b0",
+        "title": "Text — Find your",
+        "kind": "text",
+        "group": "content",
+        "value": "Find your",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f6c78c655d2",
+        "title": "Text — kind of drive.",
+        "kind": "text",
+        "group": "content",
+        "value": "kind of drive.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f01578ccf55",
+        "title": "Text — First car. Weekend escape. Everyday upgrade.",
+        "kind": "text",
+        "group": "content",
+        "value": "First car. Weekend escape. Everyday upgrade.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f75572a69d0",
+        "title": "Text — There’s a next chapter for everyone.",
+        "kind": "text",
+        "group": "content",
+        "value": "There’s a next chapter for everyone.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f10b5b3ae23",
+        "title": "Text — Loading your collection...",
+        "kind": "text",
+        "group": "content",
+        "value": "Loading your collection...",
+        "maxLength": 500,
+        "imageWidth": 1920
+      }
+    ]
+  },
+  {
+    "id": "loading",
+    "title": "Loading",
+    "file": "src/app/loading.tsx",
+    "client": true,
+    "fields": [
+      {
+        "id": "f7c87d141a3",
+        "title": "Text — REV",
+        "kind": "text",
+        "group": "content",
+        "value": "REV",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fddd8ac9673",
+        "title": "Text — DISTRICT",
+        "kind": "text",
+        "group": "content",
+        "value": "DISTRICT",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fc93093d306",
+        "title": "Text — FINDING YOUR NEXT DRIVE",
+        "kind": "text",
+        "group": "content",
+        "value": "FINDING YOUR NEXT DRIVE",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "not-found",
+    "title": "Not Found",
+    "file": "src/app/not-found.tsx",
+    "client": false,
+    "fields": [
+      {
+        "id": "f06a76e1d4b",
+        "title": "Text — A DIFFERENT ROAD AWAITS",
+        "kind": "text",
+        "group": "content",
+        "value": "A DIFFERENT ROAD AWAITS",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fc65add6365",
+        "title": "Text — This one’s",
+        "kind": "text",
+        "group": "content",
+        "value": "This one’s",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f59e91dd771",
+        "title": "Text — off the map.",
+        "kind": "text",
+        "group": "content",
+        "value": "off the map.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f78987fdd64",
+        "title": "Text — This page may have moved, or the vehicle may no longer be listed. Let’s ",
+        "kind": "text",
+        "group": "content",
+        "value": "This page may have moved, or the vehicle may no longer be listed. Let’s find your next drive.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f90930e774c",
+        "title": "Href — /inventory",
+        "kind": "link",
+        "group": "links",
+        "value": "/inventory",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f3c1c6fd225",
+        "title": "Text — Explore inventory",
+        "kind": "text",
+        "group": "content",
+        "value": "Explore inventory",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "our-story",
+    "title": "Our Story",
+    "file": "src/app/our-story/page.tsx",
+    "client": false,
+    "fields": [
+      {
+        "id": "f3cdd828978",
+        "title": "Title — The people behind the keys",
+        "kind": "text",
+        "group": "seo",
+        "value": "The people behind the keys",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "faa0654b949",
+        "title": "Src — /video/district-people-loop.mp4",
+        "kind": "video",
+        "group": "media",
+        "value": "/video/district-people-loop.mp4",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f4df41cd1c0",
+        "title": "Poster — /images/district-culture.webp",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/district-culture.webp",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f7bea0591e2",
+        "title": "Label — The District",
+        "kind": "text",
+        "group": "content",
+        "value": "The District",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fa4404c3ca6",
+        "title": "Text — THE PEOPLE BEHIND THE KEYS",
+        "kind": "text",
+        "group": "content",
+        "value": "THE PEOPLE BEHIND THE KEYS",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f8a5bb0c728",
+        "title": "Text — Built around cars.",
+        "kind": "text",
+        "group": "content",
+        "value": "Built around cars.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f73e7fd1c10",
+        "title": "Text — Driven by people.",
+        "kind": "text",
+        "group": "content",
+        "value": "Driven by people.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f84e830bf40",
+        "title": "Text — Good cars. Real people. A shared love for the drive.",
+        "kind": "text",
+        "group": "content",
+        "value": "Good cars. Real people. A shared love for the drive.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fae08d5c544",
+        "title": "Text — Welcome to RevDistrict.",
+        "kind": "text",
+        "group": "content",
+        "value": "Welcome to RevDistrict.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f7a4146ce87",
+        "title": "Text — MIDVALE, UTAH",
+        "kind": "text",
+        "group": "content",
+        "value": "MIDVALE, UTAH",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fd20ed89c02",
+        "title": "Text — There’s a story",
+        "kind": "text",
+        "group": "content",
+        "value": "There’s a story",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "ff3052671be",
+        "title": "Text — behind every key.",
+        "kind": "text",
+        "group": "content",
+        "value": "behind every key.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f018c5db9d9",
+        "title": "Text — A first set of wheels. A growing family. A weekend you’ve been planning ",
+        "kind": "text",
+        "group": "content",
+        "value": "A first set of wheels. A growing family. A weekend you’ve been planning for years. Finding a car is about where you’re going next.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fe8be6f2709",
+        "title": "Text — We’re RevDistrict, rooted right here in Midvale. Our people, our Utah co",
+        "kind": "text",
+        "group": "content",
+        "value": "We’re RevDistrict, rooted right here in Midvale. Our people, our Utah community and our love for cars are at the center of everything we do.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f41b2506f20",
+        "title": "Text — We want you to know who you’re buying from. Come meet us, take a look ar",
+        "kind": "text",
+        "group": "content",
+        "value": "We want you to know who you’re buying from. Come meet us, take a look around, and ask the questions that matter to you. No automotive dictionary required.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fc6a99b8ee3",
+        "title": "Href — /contact-us",
+        "kind": "link",
+        "group": "links",
+        "value": "/contact-us",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f59e595ea92",
+        "title": "Text — Let’s talk",
+        "kind": "text",
+        "group": "content",
+        "value": "Let’s talk",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f7a7e1cb9eb",
+        "title": "Text — Come for the cars.",
+        "kind": "text",
+        "group": "content",
+        "value": "Come for the cars.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f5bbc129e35",
+        "title": "Text — Stay for the people.",
+        "kind": "text",
+        "group": "content",
+        "value": "Stay for the people.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "facd966c23d",
+        "title": "Text — Before you visit, spend a few minutes with the team. A look at the showr",
+        "kind": "text",
+        "group": "content",
+        "value": "Before you visit, spend a few minutes with the team. A look at the showroom, the daily life, and what keeps us coming back.",
+        "maxLength": 10000,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fec1036b1db",
+        "title": "Text — ON YOUTUBE",
+        "kind": "text",
+        "group": "content",
+        "value": "ON YOUTUBE ",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fd8411e44dd",
+        "title": "Text — ON INSTAGRAM",
+        "kind": "text",
+        "group": "content",
+        "value": "ON INSTAGRAM ",
+        "maxLength": 500,
+        "imageWidth": 1920
+      }
+    ]
+  },
+  {
+    "id": "page",
+    "title": "Homepage",
+    "file": "src/app/page.tsx",
+    "client": false,
+    "fields": [
+      {
+        "id": "f9f91cbccf2",
+        "title": "Text — UTAH ROOTS. A NEW DIRECTION.",
+        "kind": "text",
+        "group": "content",
+        "value": "UTAH ROOTS. A NEW DIRECTION.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f634e054f0d",
+        "title": "Text — More than a car.",
+        "kind": "text",
+        "group": "content",
+        "value": "More than a car.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fe05d5782e4",
+        "title": "Text — A connection.",
+        "kind": "text",
+        "group": "content",
+        "value": " A connection.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fd0790d0919",
+        "title": "Text — WELCOME TO THE DISTRICT",
+        "kind": "text",
+        "group": "content",
+        "value": "WELCOME TO THE DISTRICT ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7274184bb2",
+        "title": "Text — THE PEOPLE BEHIND THE KEYS",
+        "kind": "text",
+        "group": "content",
+        "value": "THE PEOPLE BEHIND THE KEYS",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f37095f9a23",
+        "title": "Text — Car people.",
+        "kind": "text",
+        "group": "content",
+        "value": "Car people.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f5c2ae79128",
+        "title": "Text — Your people.",
+        "kind": "text",
+        "group": "content",
+        "value": "Your people.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "ff82c13f190",
+        "title": "Text — We get it. The late-night searches. The saved listings. That one car you",
+        "kind": "text",
+        "group": "content",
+        "value": "We get it. The late-night searches. The saved listings. That one car you keep coming back to.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f9ef5fbb751",
+        "title": "Text — We’re here for all of it. RevDistrict is a place for your first car, you",
+        "kind": "text",
+        "group": "content",
+        "value": "We’re here for all of it. RevDistrict is a place for your first car, your next adventure, and the one you’ve always wanted. Real conversations with people who love this as much as you do.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f291b3729b2",
+        "title": "Href — /our-story",
+        "kind": "link",
+        "group": "links",
+        "value": "/our-story",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f1432239f66",
+        "title": "Text — Meet RevDistrict",
+        "kind": "text",
+        "group": "content",
+        "value": "Meet RevDistrict",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f6fa27d8cf0",
+        "title": "Text — 40.6233° N   111.8974° W",
+        "kind": "text",
+        "group": "content",
+        "value": "40.6233° N   111.8974° W",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fdbdef6ffd8",
+        "title": "Src — /images/district-culture.webp",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/district-culture.webp",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f76cf368b17",
+        "title": "Alt — The team gathering around a car in the showroom",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "The team gathering around a car in the showroom",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fb75b78ffcc",
+        "title": "Text — A LITTLE LOOK BEHIND THE SCENES.",
+        "kind": "text",
+        "group": "content",
+        "value": "A LITTLE LOOK BEHIND THE SCENES.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f5daed4f22a",
+        "title": "Text — CARS BRING US TOGETHER.",
+        "kind": "text",
+        "group": "content",
+        "value": "CARS BRING US TOGETHER.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "privacy-policy",
+    "title": "Privacy Policy",
+    "file": "src/app/privacy-policy/page.tsx",
+    "client": false,
+    "fields": [
+      {
+        "id": "fb60d0fd780",
+        "title": "Title — Privacy Policy",
+        "kind": "text",
+        "group": "seo",
+        "value": "Privacy Policy",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f0dcdbbd1ac",
+        "title": "Text — YOUR INFORMATION, RESPECTED",
+        "kind": "text",
+        "group": "content",
+        "value": "YOUR INFORMATION, RESPECTED",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f43ec45f896",
+        "title": "Text — Privacy Policy.",
+        "kind": "text",
+        "group": "content",
+        "value": "Privacy Policy.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f6e9f687a3d",
+        "title": "Text — This notice describes how information is handled on the RevDistrict webs",
+        "kind": "text",
+        "group": "content",
+        "value": "This notice describes how information is handled on the RevDistrict website. Contact us if you have questions about your information.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f4ccfa9149f",
+        "title": "Text — Information you provide",
+        "kind": "text",
+        "group": "content",
+        "value": "Information you provide",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f8f687821f1",
+        "title": "Text — When you contact us, ask about a vehicle, request a test drive, or submi",
+        "kind": "text",
+        "group": "content",
+        "value": "When you contact us, ask about a vehicle, request a test drive, or submit a vehicle for valuation or consignment, you may provide your name, email, phone number, message, preferred appointment time, and vehicle information. We use this information to respond to your request and help with the services you ask about. Submitted inquiries are sent through our email delivery provider to the dealership’s dealr.cloud lead inbox. This website does not store inquiry contents in a database or application logs.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f1f0fc69831",
+        "title": "Text — Financing applications",
+        "kind": "text",
+        "group": "content",
+        "value": "Financing applications",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f1e51ada060",
+        "title": "Text — The credit application embedded on this site is hosted by dealr.cloud fo",
+        "kind": "text",
+        "group": "content",
+        "value": "The credit application embedded on this site is hosted by dealr.cloud for The Used Car Factory. Information you enter there is handled by that provider and the dealership under the disclosures shown in the application. This website’s contact-form server does not receive or forward the credit application. Contact the dealership about application retention, access and corrections. Do not send Social Security numbers, bank information, or copies of identity documents through the general contact form.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fb825a07314",
+        "title": "Text — Service providers and sharing",
+        "kind": "text",
+        "group": "content",
+        "value": "Service providers and sharing",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f1e25b78467",
+        "title": "Text — We may share information with the providers needed to operate our websit",
+        "kind": "text",
+        "group": "content",
+        "value": "We may share information with the providers needed to operate our website, manage inquiries and inventory, and process financing requests you authorize. We may also disclose information when required by law. Contact the dealership for details about how information in a financing application is handled.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f25ae8d5f68",
+        "title": "Text — Saved vehicles and site functionality",
+        "kind": "text",
+        "group": "content",
+        "value": "Saved vehicles and site functionality",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fa2087feb33",
+        "title": "Text — Saved vehicles are stored in your browser’s local storage on this device",
+        "kind": "text",
+        "group": "content",
+        "value": "Saved vehicles are stored in your browser’s local storage on this device. They are not an account and do not automatically transfer between devices. Clear your browser’s site data to remove this list. The payment calculator runs in your browser; calculator inputs are not submitted as a credit application.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f146394b86a",
+        "title": "Text — Third-party content and links",
+        "kind": "text",
+        "group": "content",
+        "value": "Third-party content and links",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f493ff087d1",
+        "title": "Text — Vehicle photographs may load from our inventory provider. The contact pa",
+        "kind": "text",
+        "group": "content",
+        "value": "Vehicle photographs may load from our inventory provider. The contact page includes a Google map. Loading third-party resources can disclose standard connection information, such as your IP address, to those providers. Links to CARFAX, social platforms, and maps are governed by those services’ policies.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f1a679b8eaf",
+        "title": "Text — Text messages",
+        "kind": "text",
+        "group": "content",
+        "value": "Text messages",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f0e9182da75",
+        "title": "Text — If you choose to receive text messages about your request, message and d",
+        "kind": "text",
+        "group": "content",
+        "value": "If you choose to receive text messages about your request, message and data rates may apply. You can reply STOP to opt out. Consent to text messages is not required to purchase a vehicle. Contact the team for help or to change how we communicate with you.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fa9c0dbb0ed",
+        "title": "Text — Your choices",
+        "kind": "text",
+        "group": "content",
+        "value": "Your choices",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f00bc78a2ed",
+        "title": "Text — You can contact us to ask about information you provided, request a corr",
+        "kind": "text",
+        "group": "content",
+        "value": "You can contact us to ask about information you provided, request a correction or deletion, or ask us to stop contacting you. Some information may need to be retained to fulfill a transaction or meet applicable obligations.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f54a62e72fa",
+        "title": "Text — Security",
+        "kind": "text",
+        "group": "content",
+        "value": "Security",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fe78e7870f7",
+        "title": "Text — We use safeguards appropriate to the information we handle. No online tr",
+        "kind": "text",
+        "group": "content",
+        "value": "We use safeguards appropriate to the information we handle. No online transmission or storage system can be guaranteed completely secure. Please use the designated secure financing application for sensitive financial information.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fa8dee818e4",
+        "title": "Text — Updates and contact",
+        "kind": "text",
+        "group": "content",
+        "value": "Updates and contact",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fc22dab1e68",
+        "title": "Text — This notice may be updated as the website and services change. For priva",
+        "kind": "text",
+        "group": "content",
+        "value": "This notice may be updated as the website and services change. For privacy questions, email",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f5f4aacf784",
+        "title": "Text — , call",
+        "kind": "text",
+        "group": "content",
+        "value": ", call",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "ff5edc60a20",
+        "title": "Text — , or write to",
+        "kind": "text",
+        "group": "content",
+        "value": ", or write to ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "sell-your-vehicle",
+    "title": "Sell Your Vehicle",
+    "file": "src/app/sell-your-vehicle/page.tsx",
+    "client": false,
+    "fields": [
+      {
+        "id": "f19403ce319",
+        "title": "Title — Sell or trade your vehicle",
+        "kind": "text",
+        "group": "seo",
+        "value": "Sell or trade your vehicle",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f78bd1daa9a",
+        "title": "Src — /video/district-drive-loop.mp4",
+        "kind": "video",
+        "group": "media",
+        "value": "/video/district-drive-loop.mp4",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "ffa34caafcc",
+        "title": "Poster — /images/district-road.webp",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/district-road.webp",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f4dafc65026",
+        "title": "Label — Sell and Trade",
+        "kind": "text",
+        "group": "content",
+        "value": "Sell and Trade",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fc77a8fba1b",
+        "title": "Text — SELL IT. TRADE IT. START SOMETHING NEW.",
+        "kind": "text",
+        "group": "content",
+        "value": "SELL IT. TRADE IT. START SOMETHING NEW.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f608249b109",
+        "title": "Text — Good endings.",
+        "kind": "text",
+        "group": "content",
+        "value": "Good endings.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f9557aeeae0",
+        "title": "Text — Better beginnings.",
+        "kind": "text",
+        "group": "content",
+        "value": "Better beginnings.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f0cc461fa38",
+        "title": "Text — Your car’s next chapter could be the start of yours.",
+        "kind": "text",
+        "group": "content",
+        "value": "Your car’s next chapter could be the start of yours.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f30a5f018fe",
+        "title": "Text — Tell us a little about it. We’ll take it from there.",
+        "kind": "text",
+        "group": "content",
+        "value": "Tell us a little about it. We’ll take it from there.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f8cfbbc8265",
+        "title": "Text — A little less hassle.",
+        "kind": "text",
+        "group": "content",
+        "value": "A little less hassle.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fd0594e4ff7",
+        "title": "Text — A lot more human.",
+        "kind": "text",
+        "group": "content",
+        "value": "A lot more human.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fa50ff0dd65",
+        "title": "Text — 01 / TELL US ABOUT IT",
+        "kind": "text",
+        "group": "content",
+        "value": "01 / TELL US ABOUT IT",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f1b3ef7ae55",
+        "title": "Text — Share your vehicle’s details, mileage and condition. Photos and service ",
+        "kind": "text",
+        "group": "content",
+        "value": "Share your vehicle’s details, mileage and condition. Photos and service records can follow.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f7f5a819262",
+        "title": "Text — 02 / LET’S TAKE A LOOK",
+        "kind": "text",
+        "group": "content",
+        "value": "02 / LET’S TAKE A LOOK",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fcc14b6c630",
+        "title": "Text — We’ll get in touch to discuss the car and arrange a time to see it in pe",
+        "kind": "text",
+        "group": "content",
+        "value": "We’ll get in touch to discuss the car and arrange a time to see it in person.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f724be9fe5a",
+        "title": "Text — 03 / YOUR CALL",
+        "kind": "text",
+        "group": "content",
+        "value": "03 / YOUR CALL",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f848e83ac07",
+        "title": "Text — Review the valuation, ask questions, and decide whether to sell or put i",
+        "kind": "text",
+        "group": "content",
+        "value": "Review the valuation, ask questions, and decide whether to sell or put it toward your next car.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f9992a4fa90",
+        "title": "Text — Still paying it off?",
+        "kind": "text",
+        "group": "content",
+        "value": "Still paying it off?",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f44af62d03b",
+        "title": "Text — Include the approximate balance. We can discuss the payoff process when ",
+        "kind": "text",
+        "group": "content",
+        "value": "Include the approximate balance. We can discuss the payoff process when we connect.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      }
+    ]
+  },
+  {
+    "id": "terms",
+    "title": "Terms",
+    "file": "src/app/terms/page.tsx",
+    "client": false,
+    "fields": [
+      {
+        "id": "f3bc3198b9a",
+        "title": "Title — Terms & Conditions",
+        "kind": "text",
+        "group": "seo",
+        "value": "Terms & Conditions",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f330a5b502a",
+        "title": "Text — SMS TERMS",
+        "kind": "text",
+        "group": "content",
+        "value": "SMS TERMS",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f6797a573d1",
+        "title": "Text — Terms & Conditions.",
+        "kind": "text",
+        "group": "content",
+        "value": "Terms & Conditions.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f1f91c23456",
+        "title": "Text — These terms govern the Rev District SMS program operated by Rev District",
+        "kind": "text",
+        "group": "content",
+        "value": "These terms govern the Rev District SMS program operated by Rev District LLC, doing business as Rev District.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fb5f2adc723",
+        "title": "Text — Program Description",
+        "kind": "text",
+        "group": "content",
+        "value": "Program Description",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "ff9ee83345a",
+        "title": "Text — Customers who opt in may receive text messages from Rev District concern",
+        "kind": "text",
+        "group": "content",
+        "value": "Customers who opt in may receive text messages from Rev District concerning vehicle inquiries, vehicle availability, test-drive scheduling, appointment confirmations and reminders, and related customer support. Messages may be automated or sent by dealership representatives.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f39f1bcda80",
+        "title": "Text — Consent",
+        "kind": "text",
+        "group": "content",
+        "value": "Consent",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f9a3531d48b",
+        "title": "Text — SMS participation is optional. Customers can opt in using the separate S",
+        "kind": "text",
+        "group": "content",
+        "value": "SMS participation is optional. Customers can opt in using the separate SMS consent checkbox on our website’s inquiry and test-drive forms. Consent is not a condition of purchasing a vehicle. Accepting general website terms alone does not enroll you in text messages.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f1a594be193",
+        "title": "Text — Message Frequency and Charges",
+        "kind": "text",
+        "group": "content",
+        "value": "Message Frequency and Charges",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f4fc20cc07f",
+        "title": "Text — Message frequency varies based on your inquiries, appointments, and conv",
+        "kind": "text",
+        "group": "content",
+        "value": "Message frequency varies based on your inquiries, appointments, and conversations with our team. Message and data rates may apply.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f14d3cd147e",
+        "title": "Text — Opting Out",
+        "kind": "text",
+        "group": "content",
+        "value": "Opting Out",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fcfb405d93f",
+        "title": "Text — Reply STOP to unsubscribe. You may receive a confirmation message, after",
+        "kind": "text",
+        "group": "content",
+        "value": "Reply STOP to unsubscribe. You may receive a confirmation message, after which no further messages will be sent through this program unless you opt in again.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fca0ce705c4",
+        "title": "Text — Help and Customer Support",
+        "kind": "text",
+        "group": "content",
+        "value": "Help and Customer Support",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "faccc706921",
+        "title": "Text — Reply HELP for assistance, call",
+        "kind": "text",
+        "group": "content",
+        "value": "Reply HELP for assistance, call",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fc24f0e9311",
+        "title": "Text — , or email",
+        "kind": "text",
+        "group": "content",
+        "value": ", or email",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f61afa05f90",
+        "title": "Text — Carrier Disclaimer",
+        "kind": "text",
+        "group": "content",
+        "value": "Carrier Disclaimer",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f5d80acaf11",
+        "title": "Text — Carriers are not liable for delayed or undelivered messages.",
+        "kind": "text",
+        "group": "content",
+        "value": "Carriers are not liable for delayed or undelivered messages.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f57d44a50ba",
+        "title": "Text — Privacy",
+        "kind": "text",
+        "group": "content",
+        "value": "Privacy",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fe8addb8a33",
+        "title": "Text — Please review our",
+        "kind": "text",
+        "group": "content",
+        "value": "Please review our ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f13c5202c2f",
+        "title": "Href — /privacy-policy",
+        "kind": "link",
+        "group": "links",
+        "value": "/privacy-policy",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "ff96c8637c0",
+        "title": "Text — Privacy Policy",
+        "kind": "text",
+        "group": "content",
+        "value": "Privacy Policy",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f825798cfb6",
+        "title": "Text — for information about how we handle personal information.",
+        "kind": "text",
+        "group": "content",
+        "value": "for information about how we handle personal information.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fddb6fbbef2",
+        "title": "Text — Contact",
+        "kind": "text",
+        "group": "content",
+        "value": "Contact",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "ff94ff2705a",
+        "title": "Text — Rev District LLC",
+        "kind": "text",
+        "group": "content",
+        "value": "Rev District LLC",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f512c037cba",
+        "title": "Text — Phone:",
+        "kind": "text",
+        "group": "content",
+        "value": "Phone: ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7007d16a77",
+        "title": "Text — Email:",
+        "kind": "text",
+        "group": "content",
+        "value": "Email: ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "ambient-film",
+    "title": "Ambient Film",
+    "file": "src/components/ambient-film.tsx",
+    "client": true,
+    "fields": [
+      {
+        "id": "fe85b73a361",
+        "title": "Label — Pause",
+        "kind": "text",
+        "group": "content",
+        "value": "Pause",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f346ebd45cd",
+        "title": "Label — Play",
+        "kind": "text",
+        "group": "content",
+        "value": "Play",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f4b840d828e",
+        "title": "Text — Background video",
+        "kind": "text",
+        "group": "content",
+        "value": "Background video",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "district-carousel",
+    "title": "District Carousel",
+    "file": "src/components/district-carousel.tsx",
+    "client": true,
+    "fields": [
+      {
+        "id": "f4f43330fd8",
+        "title": "Image — /images/district-detail.webp",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/district-detail.webp",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f2617fce867",
+        "title": "Title — Every detail matters.",
+        "kind": "text",
+        "group": "content",
+        "value": "Every detail matters.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f3bffccb6e2",
+        "title": "Label — THE CARE BEHIND THE CARS",
+        "kind": "text",
+        "group": "content",
+        "value": "THE CARE BEHIND THE CARS",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fc6ebbad247",
+        "title": "Image — /images/district-interior.webp",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/district-interior.webp",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f9863a43edd",
+        "title": "Title — Make room for what’s next.",
+        "kind": "text",
+        "group": "content",
+        "value": "Make room for what’s next.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f97e5760a5e",
+        "title": "Label — A NEW PERSPECTIVE",
+        "kind": "text",
+        "group": "content",
+        "value": "A NEW PERSPECTIVE",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f6c958d58b1",
+        "title": "Image — /images/district-bmw.webp",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/district-bmw.webp",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f159bf63873",
+        "title": "Title — A new chapter starts here.",
+        "kind": "text",
+        "group": "content",
+        "value": "A new chapter starts here.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fb8097ce2f3",
+        "title": "Label — YOUR NEXT POSSIBILITY",
+        "kind": "text",
+        "group": "content",
+        "value": "YOUR NEXT POSSIBILITY",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fa016b08d6f",
+        "title": "Aria Label — Life at RevDistrict",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Life at RevDistrict",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fa64058b99f",
+        "title": "Aria Label — Previous district photo",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Previous district photo",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f823a2f3484",
+        "title": "Aria Label — Next district photo",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Next district photo",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "drive-selector",
+    "title": "Drive Selector",
+    "file": "src/components/drive-selector.tsx",
+    "client": true,
+    "fields": [
+      {
+        "id": "f2a2bc571aa",
+        "title": "Text — A CONNECTION. NOT JUST A COMMUTE.",
+        "kind": "text",
+        "group": "content",
+        "value": "A CONNECTION. NOT JUST A COMMUTE.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fa2023c10f0",
+        "title": "Text — Find your",
+        "kind": "text",
+        "group": "content",
+        "value": "Find your",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fedfd55afe4",
+        "title": "Text — frequency.",
+        "kind": "text",
+        "group": "content",
+        "value": "frequency.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f9771d4942a",
+        "title": "Text — Start with your kind of drive.",
+        "kind": "text",
+        "group": "content",
+        "value": "Start with your kind of drive.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f8800609810",
+        "title": "Text — SELECT A MOOD. MEET YOUR MATCH.",
+        "kind": "text",
+        "group": "content",
+        "value": "SELECT A MOOD. MEET YOUR MATCH.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f633b812c86",
+        "title": "Text — REV / DISTRICT",
+        "kind": "text",
+        "group": "content",
+        "value": "REV / DISTRICT",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f00d4676cd2",
+        "title": "Text — TUNED TO YOU.",
+        "kind": "text",
+        "group": "content",
+        "value": " TUNED TO YOU.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f9663d723c5",
+        "title": "Aria Label — Choose your drive",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Choose your drive",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f9498579851",
+        "title": "Text — View collection",
+        "kind": "text",
+        "group": "content",
+        "value": "View collection",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f152616b383",
+        "title": "Text — Something new is always around the corner. Explore all drives or talk wi",
+        "kind": "text",
+        "group": "content",
+        "value": "Something new is always around the corner. Explore all drives or talk with the team.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "dial_all",
+        "title": "ALL DRIVES",
+        "kind": "text",
+        "group": "content",
+        "value": "ALL DRIVES",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "dial_performance",
+        "title": "SPORT",
+        "kind": "text",
+        "group": "content",
+        "value": "SPORT",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "dial_adventure",
+        "title": "EXPLORE",
+        "kind": "text",
+        "group": "content",
+        "value": "EXPLORE",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "dial_everyday",
+        "title": "EVERYDAY",
+        "kind": "text",
+        "group": "content",
+        "value": "EVERYDAY",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "film",
+    "title": "Film",
+    "file": "src/components/film.tsx",
+    "client": true,
+    "fields": [
+      {
+        "id": "fc904d9df6f",
+        "title": "Alt — The RevDistrict team behind the scenes",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "The RevDistrict team behind the scenes",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "faf91184c1d",
+        "title": "Text — MEET THE PEOPLE",
+        "kind": "text",
+        "group": "content",
+        "value": "MEET THE PEOPLE",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f3ac0565700",
+        "title": "Text — WATCH THE FILM",
+        "kind": "text",
+        "group": "content",
+        "value": "WATCH THE FILM ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "faafc93ed40",
+        "title": "Aria Label — Close film",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Close film",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f35a9b38400",
+        "title": "Text — Watch more on YouTube",
+        "kind": "text",
+        "group": "content",
+        "value": "Watch more on YouTube ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "play_title",
+        "title": "Play {0}",
+        "kind": "text",
+        "group": "content",
+        "value": "Play {0}",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "hero",
+    "title": "Hero",
+    "file": "src/components/hero.tsx",
+    "client": true,
+    "fields": [
+      {
+        "id": "fb0654631cf",
+        "title": "Title — Explore inventory",
+        "kind": "text",
+        "group": "content",
+        "value": "Explore inventory",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f94b3383f59",
+        "title": "Detail — Find your next drive",
+        "kind": "text",
+        "group": "content",
+        "value": "Find your next drive",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f6ffec7488a",
+        "title": "Href — /inventory",
+        "kind": "link",
+        "group": "links",
+        "value": "/inventory",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f7240ef218b",
+        "title": "Title — Financing",
+        "kind": "text",
+        "group": "content",
+        "value": "Financing",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f5ec99587e2",
+        "title": "Detail — A plan that fits you",
+        "kind": "text",
+        "group": "content",
+        "value": "A plan that fits you",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fd41343fc84",
+        "title": "Href — /financing",
+        "kind": "link",
+        "group": "links",
+        "value": "/financing",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f35403952f9",
+        "title": "Title — Consignment",
+        "kind": "text",
+        "group": "content",
+        "value": "Consignment",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f02d51c1d2a",
+        "title": "Detail — We sell your car for you",
+        "kind": "text",
+        "group": "content",
+        "value": "We sell your car for you",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f77ae744ed3",
+        "title": "Href — /consignment",
+        "kind": "link",
+        "group": "links",
+        "value": "/consignment",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f37e5943750",
+        "title": "Aria Label — Welcome to RevDistrict",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Welcome to RevDistrict",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f2d4bb26a3d",
+        "title": "Poster — /images/hero-film-poster.webp",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/hero-film-poster.webp",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fdf1895bf85",
+        "title": "Src — /video/district-hero-mobile.mp4",
+        "kind": "video",
+        "group": "media",
+        "value": "/video/district-hero-mobile.mp4",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f557e77f182",
+        "title": "Src — /video/district-hero.mp4",
+        "kind": "video",
+        "group": "media",
+        "value": "/video/district-hero.mp4",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f54d1567598",
+        "title": "Text — GOOD CARS. REAL PEOPLE.",
+        "kind": "text",
+        "group": "content",
+        "value": " GOOD CARS. REAL PEOPLE.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f873afc27d1",
+        "title": "Text — For the love",
+        "kind": "text",
+        "group": "content",
+        "value": "For the love",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f59e9120a89",
+        "title": "Text — of the drive.",
+        "kind": "text",
+        "group": "content",
+        "value": "of the drive.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fe924b60112",
+        "title": "Text — A car you love. People you’ll actually like.",
+        "kind": "text",
+        "group": "content",
+        "value": "A car you love. People you’ll actually like. ",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "ff17ffc14a8",
+        "title": "Text — Welcome to a different kind of dealership.",
+        "kind": "text",
+        "group": "content",
+        "value": "Welcome to a different kind of dealership.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fa2b6d0d000",
+        "title": "Text — REVDISTRICT / MIDVALE, UTAH",
+        "kind": "text",
+        "group": "content",
+        "value": "REVDISTRICT / MIDVALE, UTAH",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f6da9f36f00",
+        "title": "Aria Label — Choose your next move",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Choose your next move",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fb409c697a9",
+        "title": "Href — #the-district",
+        "kind": "link",
+        "group": "links",
+        "value": "#the-district",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fff78ae03e1",
+        "title": "Text — MEET THE DISTRICT",
+        "kind": "text",
+        "group": "content",
+        "value": "MEET THE DISTRICT ",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f896202bbbe",
+        "title": "Label — Pause background film",
+        "kind": "text",
+        "group": "content",
+        "value": "Pause background film",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f8d89ac358a",
+        "title": "Label — Play background film",
+        "kind": "text",
+        "group": "content",
+        "value": "Play background film",
+        "maxLength": 500,
+        "imageWidth": 1920
+      }
+    ]
+  },
+  {
+    "id": "inventory-browser",
+    "title": "Inventory Browser",
+    "file": "src/components/inventory-browser.tsx",
+    "client": true,
+    "fields": [
+      {
+        "id": "f83994b1ada",
+        "title": "Aria Label — Search inventory",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Search inventory",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f99c5b01c23",
+        "title": "Placeholder — Make, model, or that car you can’t stop thinking about...",
+        "kind": "text",
+        "group": "content",
+        "value": "Make, model, or that car you can’t stop thinking about...",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7284536690",
+        "title": "Text — Find your car",
+        "kind": "text",
+        "group": "content",
+        "value": "Find your car ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f661f9425d5",
+        "title": "Text — REFINE YOUR DRIVE",
+        "kind": "text",
+        "group": "content",
+        "value": "REFINE YOUR DRIVE",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f74357ebeea",
+        "title": "Aria Label — Close filters",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Close filters",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f130b6146f7",
+        "title": "Text — Remove drive style",
+        "kind": "text",
+        "group": "content",
+        "value": "Remove drive style",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f48d20c4e67",
+        "title": "Text — Saved vehicles",
+        "kind": "text",
+        "group": "content",
+        "value": " Saved vehicles ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fb919480816",
+        "title": "Text — No account needed. Saved on this browser only. Clearing site data clears",
+        "kind": "text",
+        "group": "content",
+        "value": "No account needed. Saved on this browser only. Clearing site data clears your saved vehicles.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f3d2d51e0d1",
+        "title": "Text — Reset all filters",
+        "kind": "text",
+        "group": "content",
+        "value": "Reset all filters ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fc2fa0a3b11",
+        "title": "Text — NOT SEEING THE ONE?",
+        "kind": "text",
+        "group": "content",
+        "value": "NOT SEEING THE ONE?",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fdade49bb3a",
+        "title": "Text — Tell us what’s on your mind.",
+        "kind": "text",
+        "group": "content",
+        "value": "Tell us what’s on your mind.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fcb6bca1416",
+        "title": "Text — We’ll help you find it.",
+        "kind": "text",
+        "group": "content",
+        "value": "We’ll help you find it.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f8a13d5e66d",
+        "title": "Href — /contact-us",
+        "kind": "link",
+        "group": "links",
+        "value": "/contact-us",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fe1c72abc6c",
+        "title": "Text — Let’s talk",
+        "kind": "text",
+        "group": "content",
+        "value": "Let’s talk ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fcc76d51b00",
+        "title": "Text — Filters",
+        "kind": "text",
+        "group": "content",
+        "value": " Filters",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fcfeb825ee8",
+        "title": "Text — VEHICLES",
+        "kind": "text",
+        "group": "content",
+        "value": " VEHICLES",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7bb1979a0a",
+        "title": "Text — / YOUR NEXT CHAPTER",
+        "kind": "text",
+        "group": "content",
+        "value": "/ YOUR NEXT CHAPTER",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f0e33f0492a",
+        "title": "Text — Sort vehicles",
+        "kind": "text",
+        "group": "content",
+        "value": "Sort vehicles",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f4f844be78a",
+        "title": "Text — Recently listed",
+        "kind": "text",
+        "group": "content",
+        "value": "Recently listed",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "ff370d688e9",
+        "title": "Text — Price: low to high",
+        "kind": "text",
+        "group": "content",
+        "value": "Price: low to high",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f3d4e346f83",
+        "title": "Text — Price: high to low",
+        "kind": "text",
+        "group": "content",
+        "value": "Price: high to low",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f6995715ff6",
+        "title": "Text — Lowest mileage",
+        "kind": "text",
+        "group": "content",
+        "value": "Lowest mileage",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fae11951551",
+        "title": "Text — Newest model year",
+        "kind": "text",
+        "group": "content",
+        "value": "Newest model year",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f9c93fe095b",
+        "title": "Aria Label — Inventory pages",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Inventory pages",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f4c8dedb84f",
+        "title": "Aria Label — Previous page",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Previous page",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f02c6e4e188",
+        "title": "Text — PAGE",
+        "kind": "text",
+        "group": "content",
+        "value": "PAGE ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fca2d7c0760",
+        "title": "Text — OF",
+        "kind": "text",
+        "group": "content",
+        "value": " OF ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7329aaeb59",
+        "title": "Aria Label — Next page",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Next page",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f38ba84fbb4",
+        "title": "Text — A little too specific?",
+        "kind": "text",
+        "group": "content",
+        "value": "A little too specific?",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fd83e67b873",
+        "title": "Text — Try a different make, model, price, or mileage. Your next car might be o",
+        "kind": "text",
+        "group": "content",
+        "value": "Try a different make, model, price, or mileage. Your next car might be one filter away.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f98e2733d02",
+        "title": "Text — Clear filters",
+        "kind": "text",
+        "group": "content",
+        "value": "Clear filters ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f5dbea5376f",
+        "title": "Text — Max price",
+        "kind": "text",
+        "group": "content",
+        "value": "Max price",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f274e344099",
+        "title": "Text — Any budget",
+        "kind": "text",
+        "group": "content",
+        "value": "Any budget",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f25ad86ab70",
+        "title": "Text — Up to $",
+        "kind": "text",
+        "group": "content",
+        "value": "Up to $",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f91dca5c62f",
+        "title": "Label — Make",
+        "kind": "text",
+        "group": "content",
+        "value": "Make",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f90ccaed383",
+        "title": "Label — Model",
+        "kind": "text",
+        "group": "content",
+        "value": "Model",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f2cc8f502c7",
+        "title": "Text — Body style",
+        "kind": "text",
+        "group": "content",
+        "value": "Body style",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f8a93667fb1",
+        "title": "Text — All body styles",
+        "kind": "text",
+        "group": "content",
+        "value": "All body styles",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fe957573b60",
+        "title": "Label — Car",
+        "kind": "text",
+        "group": "content",
+        "value": "Car",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f41f119767a",
+        "title": "Label — SUV",
+        "kind": "text",
+        "group": "content",
+        "value": "SUV",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f68a01bee5d",
+        "title": "Label — Truck",
+        "kind": "text",
+        "group": "content",
+        "value": "Truck",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f695705859a",
+        "title": "Label — Van",
+        "kind": "text",
+        "group": "content",
+        "value": "Van",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7750951194",
+        "title": "Label — Other",
+        "kind": "text",
+        "group": "content",
+        "value": "Other",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f3f53d7039b",
+        "title": "Text — Max mileage",
+        "kind": "text",
+        "group": "content",
+        "value": "Max mileage",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f210e55590b",
+        "title": "Text — Any mileage",
+        "kind": "text",
+        "group": "content",
+        "value": "Any mileage",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f2f856447fc",
+        "title": "Text — Up to",
+        "kind": "text",
+        "group": "content",
+        "value": "Up to ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f940b47a1da",
+        "title": "Text — mi",
+        "kind": "text",
+        "group": "content",
+        "value": " mi",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f128ea44da8",
+        "title": "Text — Search",
+        "kind": "text",
+        "group": "content",
+        "value": "Search ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f8c526e8404",
+        "title": "Text — Clear selections",
+        "kind": "text",
+        "group": "content",
+        "value": "Clear selections",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "selected_count",
+        "title": "{0} selected",
+        "kind": "text",
+        "group": "content",
+        "value": "{0} selected",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "all_options",
+        "title": "All {0}s",
+        "kind": "text",
+        "group": "content",
+        "value": "All {0}s",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "lead-form",
+    "title": "Lead Form",
+    "file": "src/components/lead-form.tsx",
+    "client": true,
+    "fields": [
+      {
+        "id": "f2aec9f3a86",
+        "title": "Text — You’re on our radar.",
+        "kind": "text",
+        "group": "content",
+        "value": "You’re on our radar.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f0ccf750260",
+        "title": "Text — Send another message",
+        "kind": "text",
+        "group": "content",
+        "value": "Send another message ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fb58038a85c",
+        "title": "Label — Vehicle valuation request",
+        "kind": "text",
+        "group": "content",
+        "value": "Vehicle valuation request",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fb5dcda0cc4",
+        "title": "Label — Contact RevDistrict",
+        "kind": "text",
+        "group": "content",
+        "value": "Contact RevDistrict",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f2ea1ef27e8",
+        "title": "Text — LET’S TALK ABOUT",
+        "kind": "text",
+        "group": "content",
+        "value": "LET’S TALK ABOUT",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f0952214391",
+        "title": "Text — Ask a question",
+        "kind": "text",
+        "group": "content",
+        "value": "Ask a question",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "ff3940c3fbb",
+        "title": "Text — Request a test drive",
+        "kind": "text",
+        "group": "content",
+        "value": "Request a test drive",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f2ea9f2be43",
+        "title": "Text — 01 / YOUR VEHICLE",
+        "kind": "text",
+        "group": "content",
+        "value": "01 / YOUR VEHICLE",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fec5a6cacbe",
+        "title": "Text — What are you driving?",
+        "kind": "text",
+        "group": "content",
+        "value": "What are you driving?",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fa29a4c9a22",
+        "title": "Text — Year *",
+        "kind": "text",
+        "group": "content",
+        "value": "Year *",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fc5019f3ec1",
+        "title": "Placeholder — 2021",
+        "kind": "text",
+        "group": "content",
+        "value": "2021",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f9929470433",
+        "title": "Text — Make *",
+        "kind": "text",
+        "group": "content",
+        "value": "Make *",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fd8e2a7e542",
+        "title": "Placeholder — Toyota",
+        "kind": "text",
+        "group": "content",
+        "value": "Toyota",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f40482a2daa",
+        "title": "Text — Model *",
+        "kind": "text",
+        "group": "content",
+        "value": "Model *",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f624788344e",
+        "title": "Placeholder — Tacoma",
+        "kind": "text",
+        "group": "content",
+        "value": "Tacoma",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fa436007f80",
+        "title": "Text — Trim",
+        "kind": "text",
+        "group": "content",
+        "value": "Trim",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f9e24975806",
+        "title": "Placeholder — TRD Off-Road",
+        "kind": "text",
+        "group": "content",
+        "value": "TRD Off-Road",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f21883d29ed",
+        "title": "Text — Mileage *",
+        "kind": "text",
+        "group": "content",
+        "value": "Mileage *",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f066203deac",
+        "title": "Placeholder — 42000",
+        "kind": "text",
+        "group": "content",
+        "value": "42000",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f702cc14c2f",
+        "title": "Text — Overall condition *",
+        "kind": "text",
+        "group": "content",
+        "value": "Overall condition *",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f839d40d125",
+        "title": "Text — Select condition",
+        "kind": "text",
+        "group": "content",
+        "value": "Select condition",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f0782b28c29",
+        "title": "Label — Excellent",
+        "kind": "text",
+        "group": "content",
+        "value": "Excellent",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7bfbb411ff",
+        "title": "Label — Good",
+        "kind": "text",
+        "group": "content",
+        "value": "Good",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f3bfdc27e70",
+        "title": "Label — Fair",
+        "kind": "text",
+        "group": "content",
+        "value": "Fair",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f266345e960",
+        "title": "Label — Needs work",
+        "kind": "text",
+        "group": "content",
+        "value": "Needs work",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f0008518667",
+        "title": "Text — VIN (optional)",
+        "kind": "text",
+        "group": "content",
+        "value": "VIN (optional)",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f0027153984",
+        "title": "Placeholder — 17-character VIN",
+        "kind": "text",
+        "group": "content",
+        "value": "17-character VIN",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f00c038d897",
+        "title": "Text — Loan balance (optional)",
+        "kind": "text",
+        "group": "content",
+        "value": "Loan balance (optional)",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f1e5f49f3e3",
+        "title": "Placeholder — Approximate payoff",
+        "kind": "text",
+        "group": "content",
+        "value": "Approximate payoff",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f6add9e3979",
+        "title": "Text — 02 / YOUR DETAILS",
+        "kind": "text",
+        "group": "content",
+        "value": "02 / YOUR DETAILS",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f995fcd694d",
+        "title": "Text — Let’s make an introduction.",
+        "kind": "text",
+        "group": "content",
+        "value": "Let’s make an introduction.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f496096f25a",
+        "title": "Text — First name *",
+        "kind": "text",
+        "group": "content",
+        "value": "First name *",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fae3e73d3f2",
+        "title": "Placeholder — First name",
+        "kind": "text",
+        "group": "content",
+        "value": "First name",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fd8caccdff3",
+        "title": "Text — Last name *",
+        "kind": "text",
+        "group": "content",
+        "value": "Last name *",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f9b498882a8",
+        "title": "Placeholder — Last name",
+        "kind": "text",
+        "group": "content",
+        "value": "Last name",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f0fa91b0d59",
+        "title": "Text — Email *",
+        "kind": "text",
+        "group": "content",
+        "value": "Email *",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fbf37ce7101",
+        "title": "Placeholder — you@email.com",
+        "kind": "text",
+        "group": "content",
+        "value": "you@email.com",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f2e12a3ec35",
+        "title": "Text — Phone *",
+        "kind": "text",
+        "group": "content",
+        "value": "Phone *",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fb7a4b71a07",
+        "title": "Placeholder — (801) 555-0123",
+        "kind": "text",
+        "group": "content",
+        "value": "(801) 555-0123",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f671feff85c",
+        "title": "Text — Preferred date *",
+        "kind": "text",
+        "group": "content",
+        "value": "Preferred date *",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f1f17ea2c12",
+        "title": "Text — Preferred time *",
+        "kind": "text",
+        "group": "content",
+        "value": "Preferred time *",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7bc40b1299",
+        "title": "Text — Choose a time",
+        "kind": "text",
+        "group": "content",
+        "value": "Choose a time",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f212455f93f",
+        "title": "Label — 10 AM–12 PM",
+        "kind": "text",
+        "group": "content",
+        "value": "10 AM–12 PM",
+        "maxLength": 80,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f1863cd2457",
+        "title": "Label — 12 PM–2 PM",
+        "kind": "text",
+        "group": "content",
+        "value": "12 PM–2 PM",
+        "maxLength": 80,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fc0a76d968b",
+        "title": "Label — 2 PM–4 PM",
+        "kind": "text",
+        "group": "content",
+        "value": "2 PM–4 PM",
+        "maxLength": 80,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fd2dffe668b",
+        "title": "Label — 4 PM–6 PM",
+        "kind": "text",
+        "group": "content",
+        "value": "4 PM–6 PM",
+        "maxLength": 80,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f8c22d38540",
+        "title": "Label — Anything else we should know?",
+        "kind": "text",
+        "group": "content",
+        "value": "Anything else we should know?",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f3a8b1d0643",
+        "title": "Label — Your message",
+        "kind": "text",
+        "group": "content",
+        "value": "Your message",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f407eee0300",
+        "title": "Label — Condition, service history, your selling timeline and target price...",
+        "kind": "text",
+        "group": "content",
+        "value": "Condition, service history, your selling timeline and target price...",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f840d415b90",
+        "title": "Label — Condition, upgrades, service history, or what you’d like to trade into..",
+        "kind": "text",
+        "group": "content",
+        "value": "Condition, upgrades, service history, or what you’d like to trade into...",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f01c7314a61",
+        "title": "Label — What can we help you with?",
+        "kind": "text",
+        "group": "content",
+        "value": "What can we help you with?",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f783e1e636c",
+        "title": "Text — Website",
+        "kind": "text",
+        "group": "content",
+        "value": "Website",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fa694760365",
+        "title": "Text — I agree to be contacted about this request and have read the",
+        "kind": "text",
+        "group": "content",
+        "value": "I agree to be contacted about this request and have read the",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fcc1c9dd8ff",
+        "title": "Href — /privacy-policy",
+        "kind": "link",
+        "group": "links",
+        "value": "/privacy-policy",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f08cd37d71b",
+        "title": "Text — privacy policy",
+        "kind": "text",
+        "group": "content",
+        "value": "privacy policy",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f48426ebf65",
+        "title": "Label — I agree to receive text messages about this request.",
+        "kind": "text",
+        "group": "content",
+        "value": "I agree to receive text messages about this request.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f17b11ada0c",
+        "title": "Label — You may also text me about this request.",
+        "kind": "text",
+        "group": "content",
+        "value": "You may also text me about this request.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f5dd97ddd7e",
+        "title": "Text — Message and data rates may apply. Reply STOP to opt out. Consent is not ",
+        "kind": "text",
+        "group": "content",
+        "value": "Message and data rates may apply. Reply STOP to opt out. Consent is not a condition of purchase.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f475b6300db",
+        "title": "Text — Email the team",
+        "kind": "text",
+        "group": "content",
+        "value": " Email the team",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f292f2daab1",
+        "title": "Label — Sending…",
+        "kind": "text",
+        "group": "content",
+        "value": "Sending…",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f9824b6ca5a",
+        "title": "Label — Request a consignment consultation",
+        "kind": "text",
+        "group": "content",
+        "value": "Request a consignment consultation",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fd96e1493ca",
+        "title": "Label — Request a valuation",
+        "kind": "text",
+        "group": "content",
+        "value": "Request a valuation",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7c98f904bb",
+        "title": "Label — Request a test drive",
+        "kind": "text",
+        "group": "content",
+        "value": "Request a test drive",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f79cd914a61",
+        "title": "Label — Request a text back",
+        "kind": "text",
+        "group": "content",
+        "value": "Request a text back",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f143a74774f",
+        "title": "Label — Send message",
+        "kind": "text",
+        "group": "content",
+        "value": "Send message",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f262f7d4a1b",
+        "title": "Label — Your appointment is confirmed only after our team contacts you.",
+        "kind": "text",
+        "group": "content",
+        "value": "Your appointment is confirmed only after our team contacts you.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7c1bcdcb6f",
+        "title": "Label — A consultation request is not a consignment agreement. Vehicle acceptanc",
+        "kind": "text",
+        "group": "content",
+        "value": "A consultation request is not a consignment agreement. Vehicle acceptance, pricing and fees are agreed with the team.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f9ba4f027d4",
+        "title": "Label — A valuation request is not a binding offer. Final value is subject to in",
+        "kind": "text",
+        "group": "content",
+        "value": "A valuation request is not a binding offer. Final value is subject to inspection.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fd553cc15ee",
+        "title": "Label — Please don’t include Social Security numbers, bank details, or other sen",
+        "kind": "text",
+        "group": "content",
+        "value": "Please don’t include Social Security numbers, bank details, or other sensitive information.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f3fb61505b1",
+        "title": "Text — Please call",
+        "kind": "text",
+        "group": "content",
+        "value": "Please call ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fabc4faf910",
+        "title": "Text — or email the team to get in touch without JavaScript.",
+        "kind": "text",
+        "group": "content",
+        "value": " or email the team to get in touch without JavaScript.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "delivery_error",
+        "title": "We couldn’t confirm delivery. Please call or email the team before submitting again.",
+        "kind": "text",
+        "group": "content",
+        "value": "We couldn’t confirm delivery. Please call or email the team before submitting again.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "vehicle_message",
+        "title": "Hi, I’m interested in the {0}. Is it still available?",
+        "kind": "text",
+        "group": "content",
+        "value": "Hi, I’m interested in the {0}. Is it still available?",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "payment-calculator",
+    "title": "Payment Calculator",
+    "file": "src/components/payment-calculator.tsx",
+    "client": true,
+    "fields": [
+      {
+        "id": "f0001db4851",
+        "title": "Text — EXPLORE YOUR BUDGET",
+        "kind": "text",
+        "group": "content",
+        "value": "EXPLORE YOUR BUDGET",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "ff5406f7b6a",
+        "title": "Text — A little closer",
+        "kind": "text",
+        "group": "content",
+        "value": "A little closer",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f41b93bf450",
+        "title": "Text — than you think.",
+        "kind": "text",
+        "group": "content",
+        "value": "than you think.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f3c926bf482",
+        "title": "Text — / month, estimated",
+        "kind": "text",
+        "group": "content",
+        "value": "/ month, estimated",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f6254542b65",
+        "title": "Text — Vehicle price",
+        "kind": "text",
+        "group": "content",
+        "value": "Vehicle price",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7fe93c49fb",
+        "title": "Text — Down payment",
+        "kind": "text",
+        "group": "content",
+        "value": "Down payment",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f601dfa1fda",
+        "title": "Text — APR",
+        "kind": "text",
+        "group": "content",
+        "value": "APR ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f9cf4918033",
+        "title": "Aria Label — APR",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "APR",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f6150d203b9",
+        "title": "Text — Loan term",
+        "kind": "text",
+        "group": "content",
+        "value": "Loan term",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f522d79150d",
+        "title": "Text — months",
+        "kind": "text",
+        "group": "content",
+        "value": " months",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f635d1c176a",
+        "title": "Text — Illustration only, not a financing offer or approval. Excludes taxes, ti",
+        "kind": "text",
+        "group": "content",
+        "value": "Illustration only, not a financing offer or approval. Excludes taxes, title, registration, dealer fees and optional products. Actual terms depend on lender approval.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f2376d2277b",
+        "title": "Text — Apply for financing",
+        "kind": "text",
+        "group": "content",
+        "value": "Apply for financing",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "site-footer",
+    "title": "Site Footer",
+    "file": "src/components/site-footer.tsx",
+    "client": false,
+    "fields": [
+      {
+        "id": "f0b739a8498",
+        "title": "Href — /",
+        "kind": "link",
+        "group": "links",
+        "value": "/",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f6231fabf03",
+        "title": "Aria Label — RevDistrict home",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "RevDistrict home",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "ff436cfe67f",
+        "title": "Src — /images/revdistrict-transparent.png",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/revdistrict-transparent.png",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fe19cd8c726",
+        "title": "Alt — RevDistrict",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "RevDistrict",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fec357e8bb0",
+        "title": "Href — /contact-us",
+        "kind": "link",
+        "group": "links",
+        "value": "/contact-us",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fa1120ab55d",
+        "title": "Text — Contact Us",
+        "kind": "text",
+        "group": "content",
+        "value": "Contact Us",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f32e03a4f3b",
+        "title": "Text — MON–SAT 9AM–8PM · SUNDAY CLOSED",
+        "kind": "text",
+        "group": "content",
+        "value": "MON–SAT 9AM–8PM · SUNDAY CLOSED",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f01dda2ec5a",
+        "title": "Text — RevDistrict",
+        "kind": "text",
+        "group": "content",
+        "value": " RevDistrict",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fcc7a9959f3",
+        "title": "Text — Rooted in Midvale, Utah.",
+        "kind": "text",
+        "group": "content",
+        "value": "Rooted in Midvale, Utah.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fb27e2e8110",
+        "title": "Href — /terms",
+        "kind": "link",
+        "group": "links",
+        "value": "/terms",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f5b2923a530",
+        "title": "Text — Terms & Conditions",
+        "kind": "text",
+        "group": "content",
+        "value": "Terms & Conditions",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f24cf2f9c1f",
+        "title": "Href — /privacy-policy",
+        "kind": "link",
+        "group": "links",
+        "value": "/privacy-policy",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7b0ebefdc6",
+        "title": "Text — Privacy Policy",
+        "kind": "text",
+        "group": "content",
+        "value": "Privacy Policy",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f49c74c049b",
+        "title": "Aria Label — RevDistrict on Instagram",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "RevDistrict on Instagram",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f425b601016",
+        "title": "Aria Label — RevDistrict on YouTube",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "RevDistrict on YouTube",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "site-header",
+    "title": "Site Header",
+    "file": "src/components/site-header.tsx",
+    "client": true,
+    "fields": [
+      {
+        "id": "fb1c3b55000",
+        "title": "Href — /",
+        "kind": "link",
+        "group": "links",
+        "value": "/",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "ff1599ee6c9",
+        "title": "Aria Label — RevDistrict home",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "RevDistrict home",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f650092be38",
+        "title": "Src — /images/revdistrict-transparent.png",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/revdistrict-transparent.png",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7927f56a3b",
+        "title": "Alt — RevDistrict",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "RevDistrict",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fca6ee2f460",
+        "title": "Aria Label — Main navigation",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Main navigation",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "ff7e277e0c8",
+        "title": "Href — /contact-us",
+        "kind": "link",
+        "group": "links",
+        "value": "/contact-us",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fc9a4c916f2",
+        "title": "Text — Let’s Talk",
+        "kind": "text",
+        "group": "content",
+        "value": "Let’s Talk ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f376f95cfc5",
+        "title": "Aria Label — Open menu",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Open menu",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f5f912be99d",
+        "title": "Text — EXPLORE THE DISTRICT",
+        "kind": "text",
+        "group": "content",
+        "value": "EXPLORE THE DISTRICT",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f5ffce81f9d",
+        "title": "Text — Navigate RevDistrict’s inventory and services.",
+        "kind": "text",
+        "group": "content",
+        "value": "Navigate RevDistrict’s inventory and services.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f8ec7cb3b40",
+        "title": "Aria Label — Close menu",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Close menu",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f1380894e14",
+        "title": "Aria Label — Expanded navigation",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Expanded navigation",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f3cac28ffd9",
+        "title": "Href — /",
+        "kind": "link",
+        "group": "links",
+        "value": "/",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fe97d4f78fa",
+        "title": "Label — Home",
+        "kind": "text",
+        "group": "content",
+        "value": "Home",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f795e5a22d3",
+        "title": "Href — /contact-us",
+        "kind": "link",
+        "group": "links",
+        "value": "/contact-us",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f431b32b85c",
+        "title": "Label — Contact Us",
+        "kind": "text",
+        "group": "content",
+        "value": "Contact Us",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "ff845d10f88",
+        "title": "Text — 0",
+        "kind": "text",
+        "group": "content",
+        "value": "0",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "vehicle-actions",
+    "title": "Vehicle Actions",
+    "file": "src/components/vehicle-actions.tsx",
+    "client": true,
+    "fields": [
+      {
+        "id": "f3cd6eaf7c9",
+        "title": "Aria Label — Share vehicle",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Share vehicle",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fd38242b304",
+        "title": "Href — #inquire",
+        "kind": "link",
+        "group": "links",
+        "value": "#inquire",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f55d04adfc5",
+        "title": "Text — Make it yours",
+        "kind": "text",
+        "group": "content",
+        "value": "Make it yours ",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "copied",
+        "title": "Link copied",
+        "kind": "text",
+        "group": "content",
+        "value": "Link copied",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "copy_error",
+        "title": "Copy the URL from your address bar.",
+        "kind": "text",
+        "group": "content",
+        "value": "Copy the URL from your address bar.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "vehicle-card",
+    "title": "Vehicle Card",
+    "file": "src/components/vehicle-card.tsx",
+    "client": true,
+    "fields": [
+      {
+        "id": "ff4a69e3e08",
+        "title": "Label — Remove saved vehicle",
+        "kind": "text",
+        "group": "content",
+        "value": "Remove saved vehicle",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f7a47dc02fe",
+        "title": "Text — Photos coming soon",
+        "kind": "text",
+        "group": "content",
+        "value": "Photos coming soon",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f99b40e17b5",
+        "title": "Text — PHOTOS",
+        "kind": "text",
+        "group": "content",
+        "value": " PHOTOS",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f8fd86bb011",
+        "title": "Label — MILEAGE ON REQUEST",
+        "kind": "text",
+        "group": "content",
+        "value": "MILEAGE ON REQUEST",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f8fd63d9c4f",
+        "title": "Label — Call for price",
+        "kind": "text",
+        "group": "content",
+        "value": "Call for price",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "view_name",
+        "title": "View {0}",
+        "kind": "text",
+        "group": "content",
+        "value": "View {0}",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "mileage_units",
+        "title": "{0} MI",
+        "kind": "text",
+        "group": "content",
+        "value": "{0} MI",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "save_label",
+        "title": "Save vehicle button",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Save vehicle",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "vehicle-gallery",
+    "title": "Vehicle Gallery",
+    "file": "src/components/vehicle-gallery.tsx",
+    "client": true,
+    "fields": [
+      {
+        "id": "fb42102ca4d",
+        "title": "Text — Photos are on the way.",
+        "kind": "text",
+        "group": "content",
+        "value": "Photos are on the way.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f2e04e5a279",
+        "title": "Text — Ask the team for a personal walkaround.",
+        "kind": "text",
+        "group": "content",
+        "value": "Ask the team for a personal walkaround.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f268bcb71b7",
+        "title": "Aria Label — View gallery",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "View gallery",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fc953bb9182",
+        "title": "Text — VIEW GALLERY",
+        "kind": "text",
+        "group": "content",
+        "value": "VIEW GALLERY",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fbdbe93e253",
+        "title": "Aria Label — Previous photo",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Previous photo",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f2b7289de50",
+        "title": "Aria Label — Next photo",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Next photo",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "fefd94228c8",
+        "title": "Aria Label — Vehicle photos",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Vehicle photos",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f065294278d",
+        "title": "Text — Vehicle photo gallery. Use the arrow buttons or left and right arrow key",
+        "kind": "text",
+        "group": "content",
+        "value": "Vehicle photo gallery. Use the arrow buttons or left and right arrow keys to change photo.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "ff95f8bdd3f",
+        "title": "Aria Label — Close gallery",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Close gallery",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f47d368c2f6",
+        "title": "Aria Label — Previous gallery photo",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Previous gallery photo",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "f5518ba1008",
+        "title": "Aria Label — Next gallery photo",
+        "kind": "text",
+        "group": "accessibility",
+        "value": "Next gallery photo",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "photo_count",
+        "title": "{0}, photo {1} of {2}",
+        "kind": "text",
+        "group": "content",
+        "value": "{0}, photo {1} of {2}",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "show_photo",
+        "title": "Show photo {0}",
+        "kind": "text",
+        "group": "content",
+        "value": "Show photo {0}",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "photo_alt",
+        "title": "{0}, photo {1}",
+        "kind": "text",
+        "group": "content",
+        "value": "{0}, photo {1}",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "visit",
+    "title": "Visit",
+    "file": "src/components/visit.tsx",
+    "client": false,
+    "fields": [
+      {
+        "id": "f7aa9e62389",
+        "title": "Src — /images/district-road.webp",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/district-road.webp",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f630453d9ce",
+        "title": "Text — MADE FOR THE DRIVE. ROOTED IN UTAH.",
+        "kind": "text",
+        "group": "content",
+        "value": " MADE FOR THE DRIVE. ROOTED IN UTAH.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fb799fc4f09",
+        "title": "Text — Your next chapter",
+        "kind": "text",
+        "group": "content",
+        "value": "Your next chapter",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f34845e708a",
+        "title": "Text — starts",
+        "kind": "text",
+        "group": "content",
+        "value": "starts ",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f5f19d364a2",
+        "title": "Text — with a key.",
+        "kind": "text",
+        "group": "content",
+        "value": "with a key.",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f77b2f6dd02",
+        "title": "Href — /contact-us",
+        "kind": "link",
+        "group": "links",
+        "value": "/contact-us",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f39e1cf43a4",
+        "title": "Text — Let’s talk",
+        "kind": "text",
+        "group": "content",
+        "value": "Let’s talk",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f02f6f0a47e",
+        "title": "Text — COME FIND US",
+        "kind": "text",
+        "group": "content",
+        "value": "COME FIND US",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f9947c84f19",
+        "title": "Text — Midvale, Utah",
+        "kind": "text",
+        "group": "content",
+        "value": "Midvale, Utah",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fe2689da7b9",
+        "title": "Text — Monday–Saturday",
+        "kind": "text",
+        "group": "content",
+        "value": "Monday–Saturday",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f2223092de0",
+        "title": "Text — 9:00 AM–8:00 PM",
+        "kind": "text",
+        "group": "content",
+        "value": "9:00 AM–8:00 PM",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "fb645528fee",
+        "title": "Text — Sunday",
+        "kind": "text",
+        "group": "content",
+        "value": "Sunday",
+        "maxLength": 500,
+        "imageWidth": 1920
+      },
+      {
+        "id": "f81b9efe54e",
+        "title": "Text — Closed",
+        "kind": "text",
+        "group": "content",
+        "value": "Closed",
+        "maxLength": 500,
+        "imageWidth": 1920
+      }
+    ]
+  },
+  {
+    "id": "settings",
+    "title": "Business contact details",
+    "file": "src/content/shared.ts",
+    "client": true,
+    "fields": [
+      {
+        "id": "phone",
+        "title": "phone",
+        "kind": "text",
+        "group": "content",
+        "value": "(801) 906-8111",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "phoneHref",
+        "title": "phone Href",
+        "kind": "link",
+        "group": "content",
+        "value": "tel:+18019068111",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "smsHref",
+        "title": "sms Href",
+        "kind": "link",
+        "group": "content",
+        "value": "sms:+18019068111",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "email",
+        "title": "email",
+        "kind": "text",
+        "group": "content",
+        "value": "utahusedcarfactory@gmail.com",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "address",
+        "title": "address",
+        "kind": "text",
+        "group": "content",
+        "value": "7036 S High Tech Dr",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "city",
+        "title": "city",
+        "kind": "text",
+        "group": "content",
+        "value": "Midvale, UT 84047",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "maps",
+        "title": "maps",
+        "kind": "link",
+        "group": "content",
+        "value": "https://www.google.com/maps/search/?api=1&query=7036+S+High+Tech+Dr+Midvale+UT+84047",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "instagram",
+        "title": "instagram",
+        "kind": "link",
+        "group": "content",
+        "value": "https://www.instagram.com/theusedcarfactoryut/",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "youtube",
+        "title": "youtube",
+        "kind": "link",
+        "group": "content",
+        "value": "https://www.youtube.com/@mcgoo_is_manic",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "navigation",
+    "title": "Main navigation",
+    "file": "src/content/shared.ts",
+    "client": true,
+    "fields": [
+      {
+        "id": "label0",
+        "title": "label0",
+        "kind": "text",
+        "group": "content",
+        "value": "Inventory",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "href0",
+        "title": "href0",
+        "kind": "link",
+        "group": "content",
+        "value": "/inventory",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "label1",
+        "title": "label1",
+        "kind": "text",
+        "group": "content",
+        "value": "Financing",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "href1",
+        "title": "href1",
+        "kind": "link",
+        "group": "content",
+        "value": "/financing",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "label2",
+        "title": "label2",
+        "kind": "text",
+        "group": "content",
+        "value": "Consignment",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "href2",
+        "title": "href2",
+        "kind": "link",
+        "group": "content",
+        "value": "/consignment",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "label3",
+        "title": "label3",
+        "kind": "text",
+        "group": "content",
+        "value": "Sell / Trade",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "href3",
+        "title": "href3",
+        "kind": "link",
+        "group": "content",
+        "value": "/sell-your-vehicle",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "label4",
+        "title": "label4",
+        "kind": "text",
+        "group": "content",
+        "value": "The District",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "href4",
+        "title": "href4",
+        "kind": "link",
+        "group": "content",
+        "value": "/our-story",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "films",
+    "title": "Welcome and story films",
+    "file": "src/content/shared.ts",
+    "client": true,
+    "fields": [
+      {
+        "id": "welcome_title",
+        "title": "welcome_title",
+        "kind": "text",
+        "group": "content",
+        "value": "More than the cars.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "welcome_src",
+        "title": "welcome_src",
+        "kind": "video",
+        "group": "media",
+        "value": "/video/meet-the-district.mp4",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "welcome_poster",
+        "title": "welcome_poster",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/team-poster.webp",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "welcome_caption",
+        "title": "welcome_caption",
+        "kind": "text",
+        "group": "content",
+        "value": "From the team’s original showroom tour. New RevDistrict films are on the way.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "story_title",
+        "title": "story_title",
+        "kind": "text",
+        "group": "content",
+        "value": "It starts with people.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "story_src",
+        "title": "story_src",
+        "kind": "video",
+        "group": "media",
+        "value": "/video/behind-the-scenes.mp4",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "story_poster",
+        "title": "story_poster",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/story-poster.webp",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "story_caption",
+        "title": "story_caption",
+        "kind": "text",
+        "group": "content",
+        "value": "A moment from the team’s original video series.",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "drive-modes",
+    "title": "Driving style labels",
+    "file": "src/content/shared.ts",
+    "client": true,
+    "fields": [
+      {
+        "id": "all",
+        "title": "all",
+        "kind": "text",
+        "group": "content",
+        "value": "All drives",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "performance",
+        "title": "performance",
+        "kind": "text",
+        "group": "content",
+        "value": "Performance",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "adventure",
+        "title": "adventure",
+        "kind": "text",
+        "group": "content",
+        "value": "Adventure",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "everyday",
+        "title": "everyday",
+        "kind": "text",
+        "group": "content",
+        "value": "Everyday",
+        "maxLength": 500,
+        "imageWidth": 1200
+      }
+    ]
+  },
+  {
+    "id": "seo",
+    "title": "Site SEO and sharing",
+    "file": "src/content/shared.ts",
+    "client": false,
+    "fields": [
+      {
+        "id": "title",
+        "title": "title",
+        "kind": "text",
+        "group": "content",
+        "value": "RevDistrict | Good cars. Real people. | Midvale, Utah",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "description",
+        "title": "description",
+        "kind": "text",
+        "group": "content",
+        "value": "A car you love. People you’ll actually like. Explore used cars, trucks and SUVs at RevDistrict in Midvale, Utah.",
+        "maxLength": 10000,
+        "imageWidth": 1200
+      },
+      {
+        "id": "image",
+        "title": "image",
+        "kind": "image",
+        "group": "media",
+        "value": "/images/revdistrict-transparent.png",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "imageAlt",
+        "title": "image Alt",
+        "kind": "text",
+        "group": "content",
+        "value": "RevDistrict logo",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "template",
+        "title": "template",
+        "kind": "text",
+        "group": "content",
+        "value": "%s | RevDistrict",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "siteName",
+        "title": "siteName",
+        "kind": "text",
+        "group": "content",
+        "value": "RevDistrict",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "skipLink",
+        "title": "skipLink",
+        "kind": "text",
+        "group": "content",
+        "value": "Skip to content",
+        "maxLength": 500,
+        "imageWidth": 1200
+      },
+      {
+        "id": "icon",
+        "title": "Browser tab icon",
+        "kind": "image",
+        "group": "media",
+        "value": "/icon.png",
+        "maxLength": 500,
+        "imageWidth": 64
+      }
+    ]
+  }
+]

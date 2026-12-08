@@ -1,4 +1,6 @@
 "use client";
+import { useContent } from "@/content/provider";
+
 import { useFilmPlayback } from "./use-film-playback";
 import { Pause, Play } from "lucide-react";
 
@@ -14,6 +16,8 @@ export function AmbientFilm({
   label: string;
   className?: string;
 }) {
+  const c = useContent();
+
   const { root, video, playing, toggle } = useFilmPlayback<HTMLDivElement>();
   return (
     <div ref={root} className={`ambient-film ${className}`}>
@@ -39,10 +43,12 @@ export function AmbientFilm({
       <button
         className="ambient-control"
         onClick={toggle}
-        aria-label={`${playing ? "Pause" : "Play"} ${label} film`}
+        aria-label={`${playing ? c("ambient-film.fe85b73a361", "Pause") : c("ambient-film.f346ebd45cd", "Play")} ${label} film`}
       >
         {playing ? <Pause size={15} /> : <Play size={15} />}
-        <span className="sr-only">Background video</span>
+        <span className="sr-only">
+          {c("ambient-film.f4b840d828e", "Background video")}
+        </span>
       </button>
     </div>
   );

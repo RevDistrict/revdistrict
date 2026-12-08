@@ -1,4 +1,7 @@
 "use client";
+import { useContent } from "@/content/provider";
+import { editableDriveModes } from "@/content/shared";
+
 import { useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import {
@@ -10,9 +13,12 @@ import {
   Heart,
   ChevronDown,
 } from "lucide-react";
-import { type Vehicle, matchesMode, driveModes } from "@/lib/vehicle";
+import { type Vehicle, matchesMode } from "@/lib/vehicle";
 import { VehicleCard } from "./vehicle-card";
 export function InventoryBrowser({ vehicles }: { vehicles: Vehicle[] }) {
+  const c = useContent();
+  const driveModes = editableDriveModes(c);
+
   const params = useSearchParams();
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [saved, setSaved] = useState<string[]>([]);
@@ -122,20 +128,26 @@ export function InventoryBrowser({ vehicles }: { vehicles: Vehicle[] }) {
           name="q"
           type="search"
           defaultValue={query}
-          aria-label="Search inventory"
-          placeholder="Make, model, or that car you can’t stop thinking about..."
+          aria-label={c("inventory-browser.f83994b1ada", "Search inventory")}
+          placeholder={c(
+            "inventory-browser.f99c5b01c23",
+            "Make, model, or that car you can’t stop thinking about...",
+          )}
         />
         <button className="button button--gold" type="submit">
-          Find your car <ArrowRight size={18} />
+          {c("inventory-browser.f7284536690", "Find your car ")}
+          <ArrowRight size={18} />
         </button>
       </form>
       <div className="inventory-layout">
         <aside className={`inventory-filters ${filtersOpen ? "is-open" : ""}`}>
           <div className="filter-heading">
-            <span className="mono">REFINE YOUR DRIVE</span>
+            <span className="mono">
+              {c("inventory-browser.f661f9425d5", "REFINE YOUR DRIVE")}
+            </span>
             <button
               className="icon-button filter-close"
-              aria-label="Close filters"
+              aria-label={c("inventory-browser.f74357ebeea", "Close filters")}
               onClick={() => setFiltersOpen(false)}
             >
               <X size={20} />
@@ -158,7 +170,9 @@ export function InventoryBrowser({ vehicles }: { vehicles: Vehicle[] }) {
             >
               {driveModes.find((item) => item.id === mode)?.label || mode}{" "}
               <X size={14} />
-              <span className="sr-only">Remove drive style</span>
+              <span className="sr-only">
+                {c("inventory-browser.f130b6146f7", "Remove drive style")}
+              </span>
             </button>
           )}
           <button
@@ -166,26 +180,40 @@ export function InventoryBrowser({ vehicles }: { vehicles: Vehicle[] }) {
             aria-pressed={onlySaved}
             onClick={() => change({ saved: onlySaved ? "" : "true" })}
           >
-            <Heart size={16} /> Saved vehicles <span>{saved.length}</span>
+            <Heart size={16} />{" "}
+            {c("inventory-browser.f48d20c4e67", " Saved vehicles ")}
+            <span>{saved.length}</span>
           </button>
           <p className="saved-help">
-            No account needed. Saved on this browser only. Clearing site data
-            clears your saved vehicles.
+            {c(
+              "inventory-browser.fb919480816",
+              "No account needed. Saved on this browser only. Clearing site data clears your saved vehicles.",
+            )}
           </p>
           {active && (
             <button className="reset-filters" onClick={reset}>
-              Reset all filters <X size={14} />
+              {c("inventory-browser.f3d2d51e0d1", "Reset all filters ")}
+              <X size={14} />
             </button>
           )}
           <div className="filter-help">
-            <span className="mono">NOT SEEING THE ONE?</span>
+            <span className="mono">
+              {c("inventory-browser.fc2fa0a3b11", "NOT SEEING THE ONE?")}
+            </span>
             <p>
-              Tell us what’s on your mind.
+              {c(
+                "inventory-browser.fdade49bb3a",
+                "Tell us what’s on your mind.",
+              )}
               <br />
-              We’ll help you find it.
+              {c("inventory-browser.fcb6bca1416", "We’ll help you find it.")}
             </p>
-            <a href="/contact-us" className="text-link">
-              Let’s talk <ArrowRight size={16} />
+            <a
+              href={c("inventory-browser.f8a13d5e66d", "/contact-us")}
+              className="text-link"
+            >
+              {c("inventory-browser.fe1c72abc6c", "Let’s talk ")}
+              <ArrowRight size={16} />
             </a>
           </div>
         </aside>
@@ -196,23 +224,39 @@ export function InventoryBrowser({ vehicles }: { vehicles: Vehicle[] }) {
               onClick={() => setFiltersOpen(!filtersOpen)}
               aria-expanded={filtersOpen}
             >
-              <SlidersHorizontal size={16} /> Filters
+              <SlidersHorizontal size={16} />{" "}
+              {c("inventory-browser.fcc76d51b00", " Filters")}
             </button>
             <p className="mono" aria-live="polite">
-              {filtered.length} VEHICLES{" "}
-              <span className="muted">/ YOUR NEXT CHAPTER</span>
+              {filtered.length}{" "}
+              {c("inventory-browser.fcfeb825ee8", " VEHICLES")}{" "}
+              <span className="muted">
+                {c("inventory-browser.f7bb1979a0a", "/ YOUR NEXT CHAPTER")}
+              </span>
             </p>
             <label className="sort-label">
-              <span className="sr-only">Sort vehicles</span>
+              <span className="sr-only">
+                {c("inventory-browser.f0e33f0492a", "Sort vehicles")}
+              </span>
               <select
                 value={sort}
                 onChange={(e) => change({ sort: e.target.value })}
               >
-                <option value="featured">Recently listed</option>
-                <option value="price-low">Price: low to high</option>
-                <option value="price-high">Price: high to low</option>
-                <option value="mileage">Lowest mileage</option>
-                <option value="year">Newest model year</option>
+                <option value="featured">
+                  {c("inventory-browser.f4f844be78a", "Recently listed")}
+                </option>
+                <option value="price-low">
+                  {c("inventory-browser.ff370d688e9", "Price: low to high")}
+                </option>
+                <option value="price-high">
+                  {c("inventory-browser.f3d4e346f83", "Price: high to low")}
+                </option>
+                <option value="mileage">
+                  {c("inventory-browser.f6995715ff6", "Lowest mileage")}
+                </option>
+                <option value="year">
+                  {c("inventory-browser.fae11951551", "Newest model year")}
+                </option>
               </select>
             </label>
           </div>
@@ -223,21 +267,32 @@ export function InventoryBrowser({ vehicles }: { vehicles: Vehicle[] }) {
                   <VehicleCard vehicle={v} key={v.id} />
                 ))}
               </div>
-              <nav className="pagination" aria-label="Inventory pages">
+              <nav
+                className="pagination"
+                aria-label={c(
+                  "inventory-browser.f9c93fe095b",
+                  "Inventory pages",
+                )}
+              >
                 <button
                   disabled={page === 1}
                   onClick={() => change({ page: String(page - 1) })}
-                  aria-label="Previous page"
+                  aria-label={c(
+                    "inventory-browser.f4c8dedb84f",
+                    "Previous page",
+                  )}
                 >
                   <ArrowLeft size={18} />
                 </button>
                 <span className="mono">
-                  PAGE {page} OF {totalPages}
+                  {c("inventory-browser.f02c6e4e188", "PAGE ")}
+                  {page} {c("inventory-browser.fca2d7c0760", " OF ")}
+                  {totalPages}
                 </span>
                 <button
                   disabled={page === totalPages}
                   onClick={() => change({ page: String(page + 1) })}
-                  aria-label="Next page"
+                  aria-label={c("inventory-browser.f7329aaeb59", "Next page")}
                 >
                   <ArrowRight size={18} />
                 </button>
@@ -246,13 +301,18 @@ export function InventoryBrowser({ vehicles }: { vehicles: Vehicle[] }) {
           ) : (
             <div className="empty-results">
               <Search size={36} />
-              <h2>A little too specific?</h2>
+              <h2>
+                {c("inventory-browser.f38ba84fbb4", "A little too specific?")}
+              </h2>
               <p>
-                Try a different make, model, price, or mileage. Your next car
-                might be one filter away.
+                {c(
+                  "inventory-browser.fd83e67b873",
+                  "Try a different make, model, price, or mileage. Your next car might be one filter away.",
+                )}
               </p>
               <button className="button button--gold" onClick={reset}>
-                Clear filters <ArrowRight size={18} />
+                {c("inventory-browser.f98e2733d02", "Clear filters ")}
+                <ArrowRight size={18} />
               </button>
             </div>
           )}
@@ -279,6 +339,8 @@ function InventoryFilterFields({
   mileage: number;
   onReset: () => void;
 }) {
+  const c = useContent();
+
   const [makes, setMakes] = useState(initialMakes);
   const [models, setModels] = useState(initialModels);
   const availableMakes = [...new Set(vehicles.map((v) => v.make))].sort();
@@ -305,29 +367,32 @@ function InventoryFilterFields({
   return (
     <div className="filter-fields">
       <label>
-        Max price
+        {c("inventory-browser.f5dbea5376f", "Max price")}
         <select
           name="budget"
           form="inventory-search"
           defaultValue={budget || ""}
         >
-          <option value="">Any budget</option>
+          <option value="">
+            {c("inventory-browser.f274e344099", "Any budget")}
+          </option>
           {[10000, 15000, 20000, 30000, 40000, 50000, 75000].map((price) => (
             <option value={price} key={price}>
-              Up to ${price.toLocaleString()}
+              {c("inventory-browser.f25ad86ab70", "Up to $")}
+              {price.toLocaleString()}
             </option>
           ))}
         </select>
       </label>
       <CheckboxFilter
-        label="Make"
+        label={c("inventory-browser.f91dca5c62f", "Make")}
         name="make"
         options={availableMakes}
         selected={makes}
         onToggle={toggleMake}
       />
       <CheckboxFilter
-        label="Model"
+        label={c("inventory-browser.f90ccaed383", "Model")}
         name="model"
         options={availableModels}
         selected={models}
@@ -340,25 +405,45 @@ function InventoryFilterFields({
         }
       />
       <label>
-        Body style
+        {c("inventory-browser.f2cc8f502c7", "Body style")}
         <select name="body" form="inventory-search" defaultValue={body}>
-          <option value="">All body styles</option>
-          {["Car", "SUV", "Truck", "Van", "Other"].map((value) => (
-            <option key={value}>{value}</option>
+          <option value="">
+            {c("inventory-browser.f8a93667fb1", "All body styles")}
+          </option>
+          {[
+            { value: "Car", label: c("inventory-browser.fe957573b60", "Car") },
+            { value: "SUV", label: c("inventory-browser.f41f119767a", "SUV") },
+            {
+              value: "Truck",
+              label: c("inventory-browser.f68a01bee5d", "Truck"),
+            },
+            { value: "Van", label: c("inventory-browser.f695705859a", "Van") },
+            {
+              value: "Other",
+              label: c("inventory-browser.f7750951194", "Other"),
+            },
+          ].map(({ value, label }) => (
+            <option key={value} value={value}>
+              {label}
+            </option>
           ))}
         </select>
       </label>
       <label>
-        Max mileage
+        {c("inventory-browser.f3f53d7039b", "Max mileage")}
         <select
           name="mileage"
           form="inventory-search"
           defaultValue={mileage || ""}
         >
-          <option value="">Any mileage</option>
+          <option value="">
+            {c("inventory-browser.f210e55590b", "Any mileage")}
+          </option>
           {[25000, 50000, 75000, 100000, 150000, 200000].map((value) => (
             <option value={value} key={value}>
-              Up to {value.toLocaleString()} mi
+              {c("inventory-browser.f2f856447fc", "Up to ")}
+              {value.toLocaleString()}{" "}
+              {c("inventory-browser.f940b47a1da", " mi")}
             </option>
           ))}
         </select>
@@ -368,10 +453,11 @@ function InventoryFilterFields({
         type="submit"
         form="inventory-search"
       >
-        Search <Search size={16} />
+        {c("inventory-browser.f128ea44da8", "Search ")}
+        <Search size={16} />
       </button>
       <button className="filter-clear" type="button" onClick={onReset}>
-        Clear selections
+        {c("inventory-browser.f8c526e8404", "Clear selections")}
       </button>
     </div>
   );
@@ -390,13 +476,18 @@ function CheckboxFilter({
   selected: string[];
   onToggle: (value: string) => void;
 }) {
+  const c = useContent();
   return (
     <details className="checkbox-filter">
       <summary>
         <span>
           {label}
           <strong>
-            {selected.length ? `${selected.length} selected` : `All ${name}s`}
+            {selected.length
+              ? c("inventory-browser.selected_count", "{0} selected", [
+                  selected.length,
+                ])
+              : c("inventory-browser.all_options", "All {0}s", [name])}
           </strong>
         </span>
         <ChevronDown size={15} aria-hidden="true" />

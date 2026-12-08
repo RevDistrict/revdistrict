@@ -1,12 +1,18 @@
 "use client";
+import { useContent } from "@/content/provider";
+import { editableDriveModes } from "@/content/shared";
+
 import { useState, useRef, useEffect } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import type { Vehicle, DriveMode } from "@/lib/vehicle";
-import { driveModes, matchesMode } from "@/lib/vehicle";
+import { matchesMode } from "@/lib/vehicle";
 import { ButtonLink } from "./ui";
 import { VehicleCard } from "./vehicle-card";
 export function DriveSelector({ vehicles }: { vehicles: Vehicle[] }) {
+  const c = useContent();
+  const driveModes = editableDriveModes(c);
+
   const [mode, setMode] = useState<DriveMode>("all");
   const root = useRef<HTMLElement>(null);
   useEffect(() => {
@@ -46,10 +52,10 @@ export function DriveSelector({ vehicles }: { vehicles: Vehicle[] }) {
       : matches;
   const degrees = { all: -105, performance: 100, adventure: 28, everyday: -35 };
   const labels = {
-    all: "ALL DRIVES",
-    performance: "SPORT",
-    adventure: "EXPLORE",
-    everyday: "EVERYDAY",
+    all: c("drive-selector.dial_all", "ALL DRIVES"),
+    performance: c("drive-selector.dial_performance", "SPORT"),
+    adventure: c("drive-selector.dial_adventure", "EXPLORE"),
+    everyday: c("drive-selector.dial_everyday", "EVERYDAY"),
   };
   return (
     <section
@@ -59,15 +65,24 @@ export function DriveSelector({ vehicles }: { vehicles: Vehicle[] }) {
     >
       <div className="drive-heading">
         <div className="drive-copy">
-          <p className="eyebrow">A CONNECTION. NOT JUST A COMMUTE.</p>
+          <p className="eyebrow">
+            {c(
+              "drive-selector.f2a2bc571aa",
+              "A CONNECTION. NOT JUST A COMMUTE.",
+            )}
+          </p>
           <h2 data-reveal>
-            Find your
+            {c("drive-selector.fa2023c10f0", "Find your")}
             <br />
-            <span data-sheen>frequency.</span>
+            <span data-sheen>
+              {c("drive-selector.fedfd55afe4", "frequency.")}
+            </span>
           </h2>
-          <p>Start with your kind of drive.</p>
+          <p>
+            {c("drive-selector.f9771d4942a", "Start with your kind of drive.")}
+          </p>
           <span className="drive-caption mono">
-            SELECT A MOOD. MEET YOUR MATCH.
+            {c("drive-selector.f8800609810", "SELECT A MOOD. MEET YOUR MATCH.")}
           </span>
         </div>
         <div className="dial-stage" aria-hidden="true">
@@ -116,7 +131,7 @@ export function DriveSelector({ vehicles }: { vehicles: Vehicle[] }) {
                   textAnchor="middle"
                   className="dial-brand"
                 >
-                  REV / DISTRICT
+                  {c("drive-selector.f633b812c86", "REV / DISTRICT")}
                 </text>
                 <g
                   className="dial-hand"
@@ -139,12 +154,16 @@ export function DriveSelector({ vehicles }: { vehicles: Vehicle[] }) {
             </div>
           </div>
           <span className="dial-annotation mono">
-            <i /> TUNED TO YOU.
+            <i /> {c("drive-selector.f00d4676cd2", " TUNED TO YOU.")}
           </span>
         </div>
       </div>
       <div className="drive-toolbar">
-        <div className="drive-tabs" role="group" aria-label="Choose your drive">
+        <div
+          className="drive-tabs"
+          role="group"
+          aria-label={c("drive-selector.f9663d723c5", "Choose your drive")}
+        >
           {driveModes.map((item) => (
             <button
               key={item.id}
@@ -163,7 +182,7 @@ export function DriveSelector({ vehicles }: { vehicles: Vehicle[] }) {
           href={`/inventory${mode === "all" ? "" : `?mode=${mode}`}`}
           variant="text"
         >
-          View collection
+          {c("drive-selector.f9498579851", "View collection")}
         </ButtonLink>
       </div>
       <div className="vehicle-grid featured-grid" aria-live="polite">
@@ -172,8 +191,10 @@ export function DriveSelector({ vehicles }: { vehicles: Vehicle[] }) {
         ))}
         {!sorted.length && (
           <p className="collection-empty">
-            Something new is always around the corner. Explore all drives or
-            talk with the team.
+            {c(
+              "drive-selector.f152616b383",
+              "Something new is always around the corner. Explore all drives or talk with the team.",
+            )}
           </p>
         )}
       </div>
