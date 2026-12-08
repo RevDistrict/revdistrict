@@ -1,0 +1,8 @@
+studio/
+.cache/
+.env*
+!.env.example
+research/
+test-results/
+playwright-report/
+.next/

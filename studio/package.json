@@ -1,0 +1,29 @@
+{
+  "name": "revdistrict-content-studio",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "sanity dev --host 127.0.0.1",
+    "build": "sanity build",
+    "deploy": "sanity deploy",
+    "validate": "sanity schema validate",
+    "seed": "sanity exec seed.ts --with-user-token",
+    "test:publish": "sanity exec verify-preview.ts --with-user-token"
+  },
+  "dependencies": {
+    "sanity": "6.27.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "styled-components": "^6.1.15"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "@types/react": "^19.0.0"
+  },
+  "overrides": {
+    "ws": "^8.23.1",
+    "tar": "^8.1.5",
+    "smol-toml": "^1.9.1",
+    "js-yaml@<4": "^3.15.3"
+  }
+}

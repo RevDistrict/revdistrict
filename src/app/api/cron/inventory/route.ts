@@ -1,3 +1,4 @@
+import { cmsDemoEnabled } from "@/lib/cms-demo";
 import { revalidateTag } from "next/cache";
 import { NextResponse, type NextRequest } from "next/server";
 import { timingSafeEqual } from "node:crypto";
@@ -17,6 +18,11 @@ function authorized(request: NextRequest) {
   return actual.length === expected.length && timingSafeEqual(actual, expected);
 }
 export async function GET(request: NextRequest) {
+  if (cmsDemoEnabled())
+    return reply(
+      { message: "Inventory imports are disabled in the CMS demo." },
+      503,
+    );
   if (!authorized(request)) return reply({ message: "Unauthorized" }, 401);
   let stage = "download";
   try {

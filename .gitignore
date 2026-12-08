@@ -49,3 +49,7 @@ playwright/.cache/
 Thumbs.db
 Desktop.ini
 .vercel
+
+# Sanity Studio build artifacts
+studio/dist/
+studio/.sanity/

@@ -1,4 +1,6 @@
 "use client";
+import { useContent } from "@/content/provider";
+
 import { useState } from "react";
 import Image from "next/image";
 import {
@@ -14,6 +16,8 @@ export function VehicleGallery({
   images: string[];
   name: string;
 }) {
+  const c = useContent();
+
   const [active, setActive] = useState(0),
     [open, setOpen] = useState(false);
   const total = images.length;
@@ -31,8 +35,13 @@ export function VehicleGallery({
   if (!total)
     return (
       <div className="gallery-missing">
-        <h2>Photos are on the way.</h2>
-        <p>Ask the team for a personal walkaround.</p>
+        <h2>{c("vehicle-gallery.fb42102ca4d", "Photos are on the way.")}</h2>
+        <p>
+          {c(
+            "vehicle-gallery.f2e04e5a279",
+            "Ask the team for a personal walkaround.",
+          )}
+        </p>
       </div>
     );
   return (
@@ -45,7 +54,11 @@ export function VehicleGallery({
           sizes="100vw"
           preload={active === 0}
           onLoad={prepareNextPhoto}
-          alt={`${name}, photo ${active + 1} of ${total}`}
+          alt={c("vehicle-gallery.photo_count", "{0}, photo {1} of {2}", [
+            name,
+            active + 1,
+            total,
+          ])}
           width={1600}
           height={1200}
           loading={active === 0 ? undefined : "eager"}
@@ -53,11 +66,13 @@ export function VehicleGallery({
         <div className="gallery-shade" />
         <button
           className="gallery-expand"
-          aria-label="View gallery"
+          aria-label={c("vehicle-gallery.f268bcb71b7", "View gallery")}
           onClick={() => setOpen(true)}
         >
           <Expand size={18} />
-          <span className="mono">VIEW GALLERY</span>
+          <span className="mono">
+            {c("vehicle-gallery.fc953bb9182", "VIEW GALLERY")}
+          </span>
         </button>
         <div className="gallery-controls">
           <span className="mono">
@@ -68,14 +83,14 @@ export function VehicleGallery({
           <button
             className="icon-button"
             onClick={() => next(-1)}
-            aria-label="Previous photo"
+            aria-label={c("vehicle-gallery.fbdbe93e253", "Previous photo")}
           >
             <ArrowLeft size={20} />
           </button>
           <button
             className="icon-button"
             onClick={() => next(1)}
-            aria-label="Next photo"
+            aria-label={c("vehicle-gallery.f2b7289de50", "Next photo")}
           >
             <ArrowRight size={20} />
           </button>
@@ -96,12 +111,17 @@ export function VehicleGallery({
           />
         </div>
       )}
-      <div className="gallery-thumbnails" aria-label="Vehicle photos">
+      <div
+        className="gallery-thumbnails"
+        aria-label={c("vehicle-gallery.fefd94228c8", "Vehicle photos")}
+      >
         {images.map((src, index) => (
           <button
             key={src}
             onClick={() => setActive(index)}
-            aria-label={`Show photo ${index + 1}`}
+            aria-label={c("vehicle-gallery.show_photo", "Show photo {0}", [
+              index + 1,
+            ])}
             aria-pressed={active === index}
           >
             <Image
@@ -129,13 +149,15 @@ export function VehicleGallery({
           >
             <Dialog.Title className="mono">{name}</Dialog.Title>
             <Dialog.Description className="sr-only">
-              Vehicle photo gallery. Use the arrow buttons or left and right
-              arrow keys to change photo.
+              {c(
+                "vehicle-gallery.f065294278d",
+                "Vehicle photo gallery. Use the arrow buttons or left and right arrow keys to change photo.",
+              )}
             </Dialog.Description>
             <Dialog.Close asChild>
               <button
                 className="icon-button dialog-close"
-                aria-label="Close gallery"
+                aria-label={c("vehicle-gallery.ff95f8bdd3f", "Close gallery")}
               >
                 <X />
               </button>
@@ -146,7 +168,10 @@ export function VehicleGallery({
               unoptimized={!canResizeVehicleImage(images[active])}
               sizes="100vw"
               loading="eager"
-              alt={`${name}, photo ${active + 1}`}
+              alt={c("vehicle-gallery.photo_alt", "{0}, photo {1}", [
+                name,
+                active + 1,
+              ])}
               width={1600}
               height={1200}
             />
@@ -154,7 +179,10 @@ export function VehicleGallery({
               <button
                 className="icon-button"
                 onClick={() => next(-1)}
-                aria-label="Previous gallery photo"
+                aria-label={c(
+                  "vehicle-gallery.f47d368c2f6",
+                  "Previous gallery photo",
+                )}
               >
                 <ArrowLeft />
               </button>
@@ -164,7 +192,10 @@ export function VehicleGallery({
               <button
                 className="icon-button"
                 onClick={() => next(1)}
-                aria-label="Next gallery photo"
+                aria-label={c(
+                  "vehicle-gallery.f5518ba1008",
+                  "Next gallery photo",
+                )}
               >
                 <ArrowRight />
               </button>

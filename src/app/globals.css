@@ -3291,3 +3291,15 @@ button:active,
   line-height: 1.7;
   margin: 25px 0;
 }
+
+.cms-preview-banner {
+  position: relative;
+  z-index: 101;
+  background: #e2ad40;
+  color: #080808;
+  padding: 10px 20px;
+  font:
+    600 12px/1.4 var(--font-inter),
+    sans-serif;
+  text-align: center;
+}

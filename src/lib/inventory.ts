@@ -1,3 +1,4 @@
+import { cmsDemoEnabled, summarizeDemoVehicle } from "./cms-demo";
 import "server-only";
 import { connection } from "next/server";
 import { unstable_cache } from "next/cache";
@@ -69,12 +70,27 @@ const getFullVehicle = unstable_cache(
 
 export async function getVehicleSummaries() {
   await connection();
+  if (cmsDemoEnabled()) {
+    const fixture = (await import("@/data/legacy-vehicles.json")).default;
+    return {
+      vehicles: fixture.vehicles.map((v) =>
+        summarizeDemoVehicle(vehicleSchema.parse(v)),
+      ),
+      updatedAt: fixture.capturedAt,
+    };
+  }
   const updatedAt = await getCapturedAt();
   assertInventoryFresh(updatedAt);
   return { vehicles: await getSummaries(), updatedAt };
 }
 
 export async function getVehicle(id: string) {
+  if (cmsDemoEnabled()) {
+    await connection();
+    const fixture = (await import("@/data/legacy-vehicles.json")).default;
+    const vehicle = fixture.vehicles.find((v) => v.id === id);
+    return vehicle ? vehicleSchema.parse(vehicle) : undefined;
+  }
   const { vehicles } = await getVehicleSummaries();
   // Unknown ids never reach the database or add cache entries.
   if (!vehicles.some((v) => v.id === id)) return undefined;

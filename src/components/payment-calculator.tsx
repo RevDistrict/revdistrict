@@ -1,4 +1,6 @@
 "use client";
+import { useContent } from "@/content/provider";
+
 import { useState } from "react";
 import { money } from "@/lib/site";
 import { monthlyPayment } from "@/lib/vehicle";
@@ -12,6 +14,8 @@ export function PaymentCalculator({
   compact?: boolean;
   vehicleId?: string;
 }) {
+  const c = useContent();
+
   const [amount, setAmount] = useState(price),
     [down, setDown] = useState(Math.round(price * 0.15)),
     [apr, setApr] = useState(8.9),
@@ -19,23 +23,27 @@ export function PaymentCalculator({
   return (
     <div className={`payment-calculator ${compact ? "is-compact" : ""}`}>
       <div className="calculator-top">
-        <span className="mono">EXPLORE YOUR BUDGET</span>
+        <span className="mono">
+          {c("payment-calculator.f0001db4851", "EXPLORE YOUR BUDGET")}
+        </span>
         <h3>
-          A little closer
+          {c("payment-calculator.ff5406f7b6a", "A little closer")}
           <br />
-          than you think.
+          {c("payment-calculator.f41b93bf450", "than you think.")}
         </h3>
         <p className="payment-result">
           <strong>
             {money(monthlyPayment(amount, Math.min(down, amount), apr, term))}
           </strong>
-          <span>/ month, estimated</span>
+          <span>
+            {c("payment-calculator.f3c926bf482", "/ month, estimated")}
+          </span>
         </p>
       </div>
       <div className="calculator-fields">
         {!compact && (
           <label>
-            Vehicle price
+            {c("payment-calculator.f6254542b65", "Vehicle price")}
             <div className="input-prefix">
               <span>$</span>
               <input
@@ -49,7 +57,7 @@ export function PaymentCalculator({
           </label>
         )}
         <label>
-          Down payment
+          {c("payment-calculator.f7fe93c49fb", "Down payment")}
           <div className="input-prefix">
             <span>$</span>
             <input
@@ -64,9 +72,10 @@ export function PaymentCalculator({
           </div>
         </label>
         <label>
-          APR <span>{apr.toFixed(1)}%</span>
+          {c("payment-calculator.f601dfa1fda", "APR ")}
+          <span>{apr.toFixed(1)}%</span>
           <input
-            aria-label="APR"
+            aria-label={c("payment-calculator.f9cf4918033", "APR")}
             type="range"
             min="0"
             max="25"
@@ -76,23 +85,24 @@ export function PaymentCalculator({
           />
         </label>
         <label>
-          Loan term
+          {c("payment-calculator.f6150d203b9", "Loan term")}
           <select
             value={term}
             onChange={(e) => setTerm(Number(e.target.value))}
           >
             {[36, 48, 60, 72, 84].map((n) => (
               <option key={n} value={n}>
-                {n} months
+                {n} {c("payment-calculator.f522d79150d", " months")}
               </option>
             ))}
           </select>
         </label>
       </div>
       <p className="calculator-disclosure">
-        Illustration only, not a financing offer or approval. Excludes taxes,
-        title, registration, dealer fees and optional products. Actual terms
-        depend on lender approval.
+        {c(
+          "payment-calculator.f635d1c176a",
+          "Illustration only, not a financing offer or approval. Excludes taxes, title, registration, dealer fees and optional products. Actual terms depend on lender approval.",
+        )}
       </p>
       {compact && (
         <ButtonLink
@@ -103,7 +113,7 @@ export function PaymentCalculator({
           }
           variant="text"
         >
-          Apply for financing
+          {c("payment-calculator.f2376d2277b", "Apply for financing")}
         </ButtonLink>
       )}
     </div>

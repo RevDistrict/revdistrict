@@ -1,3 +1,4 @@
+import { cmsDemoEnabled } from "@/lib/cms-demo";
 import { NextResponse, type NextRequest } from "next/server";
 import { createHash, randomUUID } from "node:crypto";
 import { leadSchema, rateLimit } from "@/lib/leads";
@@ -8,6 +9,11 @@ export const runtime = "nodejs";
 const reply = (body: object, status: number) =>
   NextResponse.json(body, { status, headers: { "Cache-Control": "no-store" } });
 export async function POST(request: NextRequest) {
+  if (cmsDemoEnabled())
+    return reply(
+      { message: "This is a test website. No inquiry has been sent." },
+      503,
+    );
   const reference = randomUUID();
   const expectedOrigin = new URL(
     process.env.SITE_URL ||
