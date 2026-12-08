@@ -384,6 +384,8 @@ button:active,
 }
 .vehicle-card {
   min-width: 0;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 16px;
 }
 .vehicle-card-image {
   aspect-ratio: 1.48;
@@ -472,15 +474,26 @@ button:active,
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 1px solid var(--line);
-  margin-top: 18px;
-  padding: 0 0 16px;
+  margin-top: 12px;
   gap: 10px;
 }
 .vehicle-card-bottom .mono > span {
   padding: 0 5px;
 }
-.vehicle-card-bottom strong {
+.vehicle-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 12px;
+}
+.vehicle-card-footer > a:last-child {
+  margin-left: auto;
+}
+.vehicle-card-footer .carfax-link {
+  padding: 0;
+}
+.vehicle-card-footer strong {
   font-size: 20px;
   font-weight: 450;
   letter-spacing: -0.02em;
@@ -868,7 +881,7 @@ button:active,
   flex-wrap: wrap;
   row-gap: 8px;
 }
-.inventory-grid .vehicle-card-bottom strong {
+.inventory-grid .vehicle-card-footer strong {
   font-size: 19px;
 }
 .inventory-grid .vehicle-card-bottom > .mono {
@@ -1079,7 +1092,7 @@ button:active,
   font-weight: 400;
   letter-spacing: -0.05em;
 }
-.vehicle-price > span:last-child {
+.vehicle-price > span:nth-of-type(2) {
   font-size: 10px;
   color: var(--muted);
 }
@@ -2083,10 +2096,10 @@ button:active,
   .header-contact:hover {
     color: var(--ink);
   }
-  .vehicle-card:hover .vehicle-card-image img {
+  .vehicle-card:not(:has(.carfax-link:hover)):hover .vehicle-card-image img {
     transform: scale(1.04);
   }
-  .vehicle-card:hover h3 {
+  .vehicle-card:not(:has(.carfax-link:hover)):hover h3 {
     color: var(--accent);
   }
   .film-card:hover > img {
@@ -2183,7 +2196,7 @@ button:active,
   .vehicle-card-details h3 {
     font-size: 23px;
   }
-  .vehicle-card-bottom strong {
+  .vehicle-card-footer strong {
     font-size: 18px;
   }
   .vehicle-card-bottom .mono {
@@ -2392,7 +2405,7 @@ button:active,
     padding: 0 0 15px;
     margin-top: 14px;
   }
-  .vehicle-card-bottom strong {
+  .vehicle-card-footer strong {
     font-size: 22px;
   }
   .vehicle-card-bottom .mono {
@@ -2589,7 +2602,7 @@ button:active,
   .inventory-grid .vehicle-card-details h3 {
     font-size: 29px;
   }
-  .inventory-grid .vehicle-card-bottom strong {
+  .inventory-grid .vehicle-card-footer strong {
     font-size: 22px;
   }
   .inventory-grid .vehicle-card-bottom > .mono {
@@ -2693,7 +2706,7 @@ button:active,
   .vehicle-price > .mono {
     font-size: 8px;
   }
-  .vehicle-price > span:last-child {
+  .vehicle-price > span:nth-of-type(2) {
     font-size: 9px;
   }
   .vehicle-jumpbar {
@@ -3290,4 +3303,46 @@ button:active,
   color: var(--muted);
   line-height: 1.7;
   margin: 25px 0;
+}
+.carfax-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 9px;
+  padding: 10px 0 0;
+  transition: color 0.2s;
+}
+.carfax-link > span {
+  position: relative;
+  top: 1px;
+}
+.carfax-link img {
+  height: 15px;
+  width: auto;
+}
+.carfax-link:hover {
+  color: var(--accent);
+}
+.carfax-link--button {
+  align-self: flex-end;
+  min-height: 44px;
+  padding: 10px 20px;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 10px;
+  color: var(--ink);
+}
+.carfax-link--button:hover {
+  background: transparent;
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.carfax-link--button img {
+  height: 22px;
+}
+@media (max-width: 700px) {
+  .carfax-link--button {
+    align-self: flex-start;
+  }
 }

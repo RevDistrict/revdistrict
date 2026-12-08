@@ -1,3 +1,4 @@
+import { CarfaxBadge } from "@/components/carfax-badge";
 import { Motion } from "@/components/motion";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -74,6 +75,7 @@ export default async function VehiclePage({ params }: Props) {
           <span className="mono">ASKING PRICE</span>
           <strong>{v.price ? money(v.price) : "Call for price"}</strong>
           <span>Plus taxes, registration and applicable fees</span>
+          <CarfaxBadge vin={v.vin} variant="button" />
         </div>
       </div>
       <div className="vehicle-jumpbar">

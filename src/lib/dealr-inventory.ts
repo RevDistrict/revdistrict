@@ -51,6 +51,16 @@ function bodyType(value: string): Vehicle["body"] {
   return "Other";
 }
 
+// The export HTML-escapes some titles (e.g. 6'4&quot; Box, Town &amp; Country).
+function decodeEntities(value: string) {
+  return value
+    .replace(/&quot;/gi, '"')
+    .replace(/&#0?39;|&apos;/gi, "'")
+    .replace(/&lt;/gi, "<")
+    .replace(/&gt;/gi, ">")
+    .replace(/&amp;/gi, "&");
+}
+
 function description(value: string) {
   return value
     .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "")
@@ -135,19 +145,23 @@ export function parseDealrInventory(csv: string, options: ImportOptions) {
     seenIds.add(id);
     if (vin) seenVins.add(vin);
     const year = numeric(get("Year"), "Year", row, true);
-    const make = get("Make"),
-      model = get("Model"),
-      trim = get("Trim");
+    const make = decodeEntities(get("Make")),
+      model = decodeEntities(get("Model")),
+      trim = decodeEntities(get("Trim"));
     if (!make || !model)
       throw new Error(`CSV row ${row}: Make and Model are required.`);
     const name = [year, make, model, trim].filter(Boolean).join(" ");
+    // Slugs keep using the raw text so existing vehicle URLs don't change.
+    const slugName = [year, get("Make"), get("Model"), get("Trim")]
+      .filter(Boolean)
+      .join(" ");
     const legacy = options.legacyVehicles?.find(
       (vehicle) =>
         vehicle.id === id && (!vin || vehicle.vin.toUpperCase() === vin),
     );
     const slug =
       legacy?.slug ||
-      name
+      slugName
         .normalize("NFKD")
         .replace(/[\u0300-\u036f]/g, "")
         .toLowerCase()
@@ -174,7 +188,7 @@ export function parseDealrInventory(csv: string, options: ImportOptions) {
     const equipment = get("OptionDescription")
       // The live export joins "Label: value" options with commas; split only where a new label starts.
       .split(/[|\r\n]+|,\s*(?=[A-Z][^,:]{0,80}: )/)
-      .map((item) => item.trim())
+      .map((item) => decodeEntities(item).trim())
       .filter(Boolean);
     // The empty vendor sample does not establish promotional-price precedence.
     // Use only the advertised ListPrice, never CostPrice or WholesalePrice.

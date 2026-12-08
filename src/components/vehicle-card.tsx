@@ -8,6 +8,7 @@ import {
 import { ArrowUpRight, Heart } from "lucide-react";
 import { useEffect, useState } from "react";
 import { money, number } from "@/lib/site";
+import { CarfaxBadge } from "@/components/carfax-badge";
 import { vehicleHref, type Vehicle } from "@/lib/vehicle";
 export function SaveVehicle({
   id,
@@ -110,9 +111,14 @@ export function VehicleCard({
             {v.mileage ? `${number(v.mileage)} MI` : "MILEAGE ON REQUEST"}{" "}
             <span>·</span> {v.drivetrain}
           </span>
-          <strong>{v.price ? money(v.price) : "Call for price"}</strong>
         </div>
       </Link>
+      <div className="vehicle-card-footer">
+        <CarfaxBadge vin={v.vin} />
+        <Link href={vehicleHref(v)} aria-label={`View ${v.name}`}>
+          <strong>{v.price ? money(v.price) : "Call for price"}</strong>
+        </Link>
+      </div>
     </article>
   );
 }
