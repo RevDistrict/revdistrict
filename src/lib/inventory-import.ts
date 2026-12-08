@@ -79,6 +79,11 @@ async function saveInventory(snapshot: z.infer<typeof inventorySchema>) {
     await client.query("BEGIN");
     await client.query("SELECT pg_advisory_xact_lock(7101)");
     const ids = snapshot.vehicles.map((v) => v.id);
+    const existing = new Set(
+      (await client.query<{ id: string }>("SELECT id FROM vehicles")).rows.map(
+        (r) => r.id,
+      ),
+    );
     // One statement, and unchanged rows are skipped so a no-op import writes nothing.
     const upserted = await client.query(
       `INSERT INTO vehicles (id, status, data, updated_at)
@@ -110,7 +115,13 @@ async function saveInventory(snapshot: z.infer<typeof inventorySchema>) {
       [snapshot.capturedAt],
     );
     await client.query("COMMIT");
-    return (upserted.rowCount ?? 0) + (removed.rowCount ?? 0) > 0;
+    return {
+      changed: (upserted.rowCount ?? 0) + (removed.rowCount ?? 0) > 0,
+      // An empty table is a first import, not a batch of new cars.
+      added: existing.size
+        ? snapshot.vehicles.filter((v) => !existing.has(v.id))
+        : [],
+    };
   } catch (error) {
     await client.query("ROLLBACK").catch(() => {});
     throw error;
@@ -133,11 +144,12 @@ export async function syncInventory(source: {
     dealerId: required("DEALR_DEALER_ID"),
     legacyVehicles: legacy.vehicles,
   });
-  const changed = await saveInventory(snapshot);
+  const { changed, added } = await saveInventory(snapshot);
   return {
     event: "inventory.imported",
     vehicles: snapshot.vehicles.length,
     capturedAt: snapshot.capturedAt,
     changed,
+    added: added.map((v) => ({ vin: v.vin, name: v.name })),
   };
 }
